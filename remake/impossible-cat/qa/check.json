@@ -1,0 +1,16 @@
+{
+  "reference": "../ins/4955914_0.mp4",
+  "output": "output/Impossible-Cat.mp4",
+  "pair": "output/Impossible-Cat-compare.mp4",
+  "width": 720,
+  "height": 1280,
+  "r_frame_rate": "12/1",
+  "duration": "23.916667",
+  "nb_read_frames": "287",
+  "identicalPresentationTimes": {
+    "videoFrames": 287,
+    "audioPackets": 517
+  },
+  "aac": "SHA256=cbd669c84a4a09b5ddc8063aba14dde73a2c919a19890bed8c083fb93c91e5f2",
+  "decodedAudio": "SHA256=4a8141f1d008d578de4cb7396ca385d7aa5b8e396d99878c651f90d16de8d4e9"
+}

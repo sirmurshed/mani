@@ -1,0 +1,2233 @@
+{
+  "format": 1,
+  "units": "zero-based frames [start,end), 720x1280. All paths relative to project root.",
+  "completed": [
+    "4449894",
+    "4926589",
+    "4955914",
+    "6151710",
+    "7463956"
+  ],
+  "next": "7474370",
+  "references": {
+    "4449894": {
+      "title": "پاییز",
+      "source": "ins/4449894_0.mp4",
+      "movie": "frames/Autumn-282.mp4",
+      "cels": "frames/svg",
+      "timeline": "frames/timeline.json",
+      "fps": 12,
+      "frames": 282,
+      "clips": [
+        [
+          "profile-walk",
+          82,
+          92,
+          "قدم‌های یکی‌درمیان، دوربین همراه سوژه، حرکت جداگانهٔ درخت و زمین"
+        ],
+        [
+          "throw-hands",
+          92,
+          104,
+          "جمع شدن شانه‌ها و پرتاب دست‌ها در فریم ۹۵"
+        ],
+        [
+          "jump",
+          107,
+          127,
+          "جهش و فرودهای متناوب در ساحل"
+        ],
+        [
+          "celebrate",
+          127,
+          144,
+          "بالا رفتن دست‌ها و چرخش سر"
+        ],
+        [
+          "crush",
+          144,
+          152,
+          "چشم‌ها در ۱۴۴ باز می‌شوند، فشردگی از ۱۴۹"
+        ],
+        [
+          "long-hold",
+          199,
+          266,
+          "مکث طولانی با نزدیک شدن دوربین"
+        ]
+      ]
+    },
+    "4926589": {
+      "title": "مرد هندوانه‌به‌دست",
+      "source": "ins/4926589_0.mp4",
+      "movie": "remake/output/Melon-476.mp4",
+      "cels": "motion/4926589/svg",
+      "timeline": "motion/4926589/timeline.json",
+      "tracks": "motion/4926589/tracks.json",
+      "fps": 13,
+      "frames": 476,
+      "ssim": 0.98119,
+      "clips": [
+        [
+          "squat-stand",
+          17,
+          21,
+          "خیز، عقب رفتن قاب و بلند شدن"
+        ],
+        [
+          "offer",
+          50,
+          83,
+          "حرکت ظرف با جابه‌جایی مخالف سر"
+        ],
+        [
+          "duo-entry",
+          113,
+          117,
+          "ورود میکروفون و شخص دوم از راست"
+        ],
+        [
+          "bend",
+          127,
+          140,
+          "خم شدن کنار میکروفون"
+        ],
+        [
+          "arms-down",
+          189,
+          204,
+          "جمع شدن زانوها و رها شدن دست‌ها"
+        ],
+        [
+          "hands-on-head",
+          204,
+          217,
+          "دست روی سر و سپس راست شدن"
+        ],
+        [
+          "trio-entry",
+          217,
+          220,
+          "باز شدن قاب برای نفر سوم"
+        ],
+        [
+          "lift",
+          300,
+          327,
+          "بالا آوردن حیوان و پایین بردن آن"
+        ],
+        [
+          "anticipate",
+          337,
+          347,
+          "نشستن کوتاه و جمع کردن مشت‌ها"
+        ],
+        [
+          "spread",
+          347,
+          372,
+          "باز کردن دست‌ها در ۳۵۸ و نزدیک شدن سریع دوربین"
+        ],
+        [
+          "cheer",
+          372,
+          379,
+          "کات به شادی دسته‌جمعی"
+        ],
+        [
+          "exit",
+          379,
+          386,
+          "خروج از قاب و خطوط گذار"
+        ],
+        [
+          "replay",
+          386,
+          459,
+          "بازگشت به قاب اول در نمایش ضبط دوربین"
+        ]
+      ]
+    },
+    "4955914": {
+      "title": "کارهای محال",
+      "source": "ins/4955914_0.mp4",
+      "movie": "remake/output/Impossible-287.mp4",
+      "cels": "motion/4955914/svg",
+      "timeline": "motion/4955914/timeline.json",
+      "tracks": "motion/4955914/tracks.json",
+      "fps": 12,
+      "frames": 287,
+      "ssim": 0.985919,
+      "clips": [
+        [
+          "snap",
+          1,
+          8,
+          "باز شدن ناگهانی انگشت‌ها و مکث"
+        ],
+        [
+          "flex",
+          12,
+          32,
+          "بزرگ شدن کف دست، جمع کردن مشت‌ها و نمایش بازو"
+        ],
+        [
+          "spring-exit",
+          30,
+          34,
+          "خم شدن زانوها و خروج کشیده از سمت راست"
+        ],
+        [
+          "thread-loop",
+          34,
+          64,
+          "رسیدن طناب به سوزن، عبور و حلقه زدن"
+        ],
+        [
+          "toss-cut",
+          64,
+          89,
+          "پرتاب در ۷۳، گذر تیغه در ۷۹ و برش به سیاهی در ۸۱"
+        ],
+        [
+          "fall",
+          89,
+          98,
+          "افتادن برش‌ها روی تخته و مکث روی نتیجه"
+        ],
+        [
+          "parking",
+          98,
+          112,
+          "ورود ماشین از نزدیک، عقب رفتن و چرخش"
+        ],
+        [
+          "sculpt",
+          112,
+          136,
+          "ضربه و گردوغبار، آشکار شدن مجسمه، جهش و فرود"
+        ],
+        [
+          "block-pull",
+          136,
+          155,
+          "برداشتن قطعه از برج و فرود بقیه قطعات"
+        ],
+        [
+          "separate",
+          155,
+          187,
+          "تغییر مقیاس از میز به دو نقطه و جدایی سریع"
+        ],
+        [
+          "witness",
+          187,
+          203,
+          "ورود ناظر از راست و تغییر رفتار آشپز"
+        ],
+        [
+          "topple",
+          203,
+          224,
+          "برگشت به مجسمه و افتادن سر آن"
+        ],
+        [
+          "park-return",
+          224,
+          271,
+          "پارک از نمای دور، حرکت در عمق و خروج راننده"
+        ]
+      ]
+    },
+    "6151710": {
+      "title": "بابام شب یلدا",
+      "source": "ins/6151710_0.mp4",
+      "movie": "remake/output/Yalda-369.mp4",
+      "cels": "motion/6151710/svg",
+      "timeline": "motion/6151710/timeline.json",
+      "tracks": "motion/6151710/tracks.json",
+      "motion": "motion/6151710/motion.json",
+      "fps": 12,
+      "frames": 369,
+      "ssim": 0.976286,
+      "clips": [
+        [
+          "arrival",
+          0,
+          21,
+          "ورود با دو کیسه، خم شدن زانو، تغییر مقیاس قاب"
+        ],
+        [
+          "sofa",
+          21,
+          43,
+          "گرفتن مبل و تغییر ارتفاع در فریم ۲۶"
+        ],
+        [
+          "fruit",
+          43,
+          66,
+          "نصف شدن انار در ۴۸، سینی در پیش‌زمینه در ۵۴"
+        ],
+        [
+          "shovel",
+          66,
+          93,
+          "سه پرتاب به فاصلهٔ هشت فریم"
+        ],
+        [
+          "wait",
+          93,
+          136,
+          "نشستن، نگاه به ساعت و برگشت"
+        ],
+        [
+          "rush",
+          136,
+          164,
+          "باز کردن در، پرتاب به عقب و موج مهمان‌ها"
+        ],
+        [
+          "kids",
+          164,
+          179,
+          "چرخهٔ پرش و فرود"
+        ],
+        [
+          "left-right",
+          179,
+          194,
+          "خم شدن و چرخش سر"
+        ],
+        [
+          "guests",
+          194,
+          213,
+          "گفت‌وگو در اتاق"
+        ],
+        [
+          "right-left",
+          213,
+          226,
+          "برگشت سر به چپ"
+        ],
+        [
+          "nuts",
+          226,
+          249,
+          "چرخهٔ دست به دهان"
+        ],
+        [
+          "recoil",
+          249,
+          266,
+          "واکنش نزدیک و باز شدن چشم‌ها"
+        ],
+        [
+          "reach",
+          266,
+          276,
+          "برداشتن کنترل در ۲۷۱"
+        ],
+        [
+          "seated",
+          276,
+          353,
+          "پایین آوردن کنترل و مکث جمعی پای تلویزیون"
+        ],
+        [
+          "end",
+          353,
+          369,
+          "کارت پایان"
+        ]
+      ]
+    },
+    "7463956": {
+      "title": "وضعیت هوا",
+      "source": "ins/7463956_0.mp4",
+      "movie": "remake/output/Weather-345.mp4",
+      "cels": "motion/7463956/svg",
+      "timeline": "motion/7463956/timeline.json",
+      "tracks": "motion/7463956/tracks.json",
+      "motion": "motion/7463956/motion.json",
+      "fps": 12,
+      "frames": 345,
+      "ssim": 0.987997,
+      "clips": [
+        [
+          "rain",
+          0,
+          16,
+          "باران، برق و اشاره به پنجره"
+        ],
+        [
+          "raincoat",
+          16,
+          34,
+          "برداشتن بارانی و پوشیدن آن"
+        ],
+        [
+          "umbrella",
+          34,
+          78,
+          "ورود با چتر، نمای باز، چرخاندن چتر و برگشت"
+        ],
+        [
+          "summer",
+          78,
+          98,
+          "تعویض بارانی با پیراهن تابستانی"
+        ],
+        [
+          "snow",
+          98,
+          115,
+          "خروج و تغییر به نمای باز برفی"
+        ],
+        [
+          "shrug",
+          115,
+          164,
+          "بالا انداختن شانه‌ها و برگشت به خانه"
+        ],
+        [
+          "coat",
+          164,
+          182,
+          "پوشیدن کاپشن"
+        ],
+        [
+          "heat",
+          182,
+          211,
+          "بیابان و گرمای شدید"
+        ],
+        [
+          "test",
+          211,
+          244,
+          "سه بار جلو آمدن برف هم‌زمان با دست"
+        ],
+        [
+          "withdraw",
+          244,
+          266,
+          "فکر کردن، اشاره و خروج"
+        ],
+        [
+          "decoy",
+          266,
+          275,
+          "ورود و توقف آدمک روی چرخ"
+        ],
+        [
+          "jump",
+          275,
+          283,
+          "پرش از پنجره و غلت"
+        ],
+        [
+          "walk",
+          283,
+          301,
+          "راه رفتن و جدا شدن ریش در باد"
+        ],
+        [
+          "cloud",
+          301,
+          314,
+          "رسیدن ابر و برق"
+        ],
+        [
+          "flood",
+          314,
+          329,
+          "ریزش آب و پوشاندن قاب"
+        ],
+        [
+          "end",
+          329,
+          345,
+          "کارت پایان"
+        ]
+      ]
+    }
+  },
+  "productions": {
+    "leaf-v3": {
+      "approved": true,
+      "frames": 136,
+      "fps": 12,
+      "actor": "remake/leaf-v3/stage.js",
+      "movie": "remake/output/First-Leaf-v3.mp4",
+      "clips": [
+        [
+          "walk",
+          0,
+          14,
+          "قدم"
+        ],
+        [
+          "catch",
+          14,
+          30,
+          "تماس برگ در ۲۴"
+        ],
+        [
+          "wish",
+          30,
+          56,
+          "پرتاب در ۴۴"
+        ],
+        [
+          "panic",
+          56,
+          76,
+          "جا خوردن در ۶۶"
+        ],
+        [
+          "impact",
+          76,
+          79,
+          "فشردگی"
+        ],
+        [
+          "emerge",
+          79,
+          105,
+          "بیرون آمدن سر از ۹۲"
+        ],
+        [
+          "slap",
+          105,
+          136,
+          "برگ آخر در ۱۲۵"
+        ]
+      ]
+    },
+    "leaf-cat": {
+      "frames": 136,
+      "fps": 12,
+      "timing": "leaf-v3",
+      "actor": "remake/leaf-cat/stage.js",
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "movie": "remake/output/First-Leaf-Cat.mp4"
+    },
+    "offer-cat": {
+      "frames": 33,
+      "fps": 13,
+      "ref": "4926589",
+      "span": [
+        50,
+        83
+      ],
+      "motion": "motion/4926589/offer.json",
+      "renderer": "remake/melon/transfer.js",
+      "movie": "remake/output/Cat-offer.mp4",
+      "comparison": "remake/output/Cat-offer-compare.mp4",
+      "checked": "Prop center, angle and head translation compared to reconstruction. Arm reach is retargeted, sample is silent."
+    },
+    "sculpt-cat": {
+      "frames": 24,
+      "fps": 12,
+      "ref": "4955914",
+      "span": [
+        112,
+        136
+      ],
+      "motion": "motion/4955914/sculpt.json",
+      "renderer": "remake/impossible/transfer.js",
+      "movie": "remake/output/Cat-sculpt.mp4",
+      "comparison": "remake/output/Cat-sculpt-compare.mp4",
+      "checked": "Head and hammer centroids checked against the source. Frame 123 partial. Frames 125 and 127 hidden, use contact at 121 behind dust. New cat statue, arm and leg poses. Silent test, comparison at half speed.",
+      "status": "superseded by sculpt-cat-v2: shortened torso and disconnected joints"
+    },
+    "sculpt-cat-v2": {
+      "frames": 24,
+      "fps": 12,
+      "ref": "4955914",
+      "span": [
+        112,
+        136
+      ],
+      "motion": "motion/4955914/sculpt.json",
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "renderer": "remake/sculpt-v2/transfer.js",
+      "movie": "remake/output/Cat-sculpt-v2.mp4",
+      "comparison": "remake/output/Cat-sculpt-v2-compare.mp4",
+      "revisionComparison": "remake/output/Cat-sculpt-before-after.mp4",
+      "checked": "Model-sheet proportions. Keep eye-to-hem 312 units, hem width 102, ears 90 above eye, ankles at 410 in rest pose. Share a single hip transform for shoulders, legs and tail. Re-stage the tools and stone to fit the character. Retain the timing of strikes and jump, not the human silhouette. QA all 24 frames, awaiting creative review."
+    },
+    "impossible-cat": {
+      "ref": "4955914",
+      "frames": 287,
+      "fps": 12,
+      "span": [
+        0,
+        287
+      ],
+      "status": "full transfer rendered",
+      "movie": "remake/output/Impossible-Cat.mp4",
+      "comparison": "remake/output/Impossible-Cat-compare.mp4",
+      "motion": "motion/4955914/tracks.json",
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "renderer": "remake/impossible-cat/stage.js",
+      "checks": "remake/impossible-cat/qa/check.json",
+      "sheet": "remake/impossible-cat/qa/all.jpg",
+      "shots": [
+        [
+          0,
+          34,
+          "paw and room"
+        ],
+        [
+          34,
+          64,
+          "needle pinch"
+        ],
+        [
+          64,
+          98,
+          "tomato toss, slice and land"
+        ],
+        [
+          98,
+          112,
+          "parking"
+        ],
+        [
+          112,
+          136,
+          "sculpt-cat-v2"
+        ],
+        [
+          136,
+          155,
+          "blindfold and block"
+        ],
+        [
+          155,
+          187,
+          "lab and molecule"
+        ],
+        [
+          187,
+          203,
+          "egg drop"
+        ],
+        [
+          203,
+          224,
+          "cat statue falls"
+        ],
+        [
+          224,
+          271,
+          "street and driver"
+        ],
+        [
+          271,
+          287,
+          "source end card"
+        ]
+      ],
+      "checked": "Compared 287 video timestamps, 517 AAC packet timestamps and both AAC and decoded audio hashes against the supplied MP4. Cat left, original right. Reviewed sheet and close-ups. Pinch pads follow finger centers and the near tomato slice passes in front of whiskers at 92. Keep the human witness and end card. Poses, cat bust and some captions redrawn."
+    },
+    "yalda-cat": {
+      "ref": "6151710",
+      "frames": 369,
+      "fps": 12,
+      "span": [
+        0,
+        369
+      ],
+      "status": "rendered, awaiting creative review",
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "renderer": "remake/yalda/stage.js",
+      "motion": "motion/6151710/motion.json",
+      "movie": "remake/output/Yalda-Cat.mp4",
+      "comparison": "remake/output/Yalda-Cat-compare.mp4",
+      "checks": "motion/6151710/qa/check.json",
+      "sheet": "motion/6151710/qa/all.jpg",
+      "checked": "369 frames, matched source video and audio presentation timestamps. AAC and decoded PCM hashes match. Father replaced. Sofa and remote grips, seated pose and flung pose staged for the cat. At 181 and 182 use manually located face instead of shoulder. Exclude remote from mouth data at 271 onward."
+    },
+    "weather-cat": {
+      "ref": "7463956",
+      "frames": 345,
+      "fps": 12,
+      "span": [
+        0,
+        345
+      ],
+      "status": "superseded, user requested closer poses and action while keeping the cat",
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "renderer": "remake/weather/stage.js",
+      "motion": "motion/7463956/motion.json",
+      "movie": "remake/output/Weather-Cat.mp4",
+      "comparison": "remake/output/Weather-Cat-compare.mp4",
+      "checks": "motion/7463956/qa/check.json",
+      "sheet": "motion/7463956/qa/all.jpg",
+      "checked": "345 frames and 621 audio packets with matched presentation times, AAC and decoded PCM. Retargeted wardrobe, umbrella, reach, dummy, leap and walk. Decoy clipped at 266 and beard at 299–300. See motion/7463956/README.md."
+    },
+    "weather-cat-v2": {
+      "ref": "7463956",
+      "frames": 345,
+      "fps": 12,
+      "span": [
+        0,
+        345
+      ],
+      "status": "approved for pose and motion transfer",
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "renderer": "remake/weather-v2/stage.js",
+      "motion": "motion/7463956/motion.json",
+      "movie": "remake/output/Weather-Cat-v2.mp4",
+      "comparison": "remake/output/Weather-Cat-v2-compare.mp4",
+      "checks": "motion/7463956/qa/v2/check.json",
+      "sheet": "motion/7463956/qa/v2/all.jpg",
+      "checked": "Original garment, limb and prop vectors follow each cel. 94 head pose keys plus separate wide, opening, dressing and dummy drawings. Matched 345 video times, 621 audio times and AAC/PCM hashes. The color overlap check measures visible clothing only.",
+      "poses": "remake/weather-v2/poses.js",
+      "poseChecks": "motion/7463956/qa/v2/pose-checks.json",
+      "approved": true
+    },
+    "candle": {
+      "title": "مانی و شمع",
+      "status": "superseded, user requested stronger resemblance to references",
+      "approved": false,
+      "frames": 146,
+      "fps": 12,
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "renderer": "remake/candle/stage.js",
+      "foley": "remake/candle/sound.mjs",
+      "movie": "remake/output/Mani-Candle.mp4",
+      "checks": "remake/candle/qa/check.json",
+      "sheet": "remake/candle/qa/all.jpg",
+      "timingNotes": "Restaged First Leaf walk with advancing foot contacts every three frames. Recoil accent uses the timing of the down-up motion at Yalda 249–253. New room, props, animation, story and effects.",
+      "clips": [
+        [
+          "enter",
+          0,
+          21,
+          "ورود با قدم سه‌فریمی و توقف"
+        ],
+        [
+          "puff",
+          21,
+          47,
+          "فوت کوتاه، برگشت شعله و مکث"
+        ],
+        [
+          "inflate",
+          47,
+          61,
+          "دم عمیق و باد کردن لپ‌ها"
+        ],
+        [
+          "blow",
+          61,
+          70,
+          "فوت دوم و خم شدن شعله"
+        ],
+        [
+          "out",
+          70,
+          84,
+          "دود فتیله و لبخند"
+        ],
+        [
+          "spark",
+          84,
+          97,
+          "برگشت شعله، جا خوردن مانی و دم شعله"
+        ],
+        [
+          "blast",
+          97,
+          111,
+          "فوت متقابل و پرتاب به بیرون قاب"
+        ],
+        [
+          "peek",
+          111,
+          132,
+          "سرک کشیدن و نگاه به دوربین"
+        ],
+        [
+          "duck",
+          132,
+          146,
+          "فوت آخر و عقب کشیدن سر"
+        ]
+      ]
+    },
+    "candle-v2": {
+      "title": "مانی و شمع، نسخهٔ دوم",
+      "status": "superseded, user asked for closer visual design to Weather Cat V2 and First Leaf V3",
+      "approved": false,
+      "frames": 146,
+      "fps": 12,
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "renderer": "remake/candle-v2/stage.js",
+      "foley": "remake/candle-v2/sound.mjs",
+      "movie": "remake/output/Mani-Candle-v2.mp4",
+      "checks": "remake/candle-v2/qa/check.json",
+      "sheet": "remake/candle-v2/qa/all.jpg",
+      "timingNotes": "First Leaf Cat walk drawings and paper atlas, flat room inspired by Weather, reaction and cutaway framing inspired by Autumn and Yalda. New poses, candle and fire contours. Both exports have the same synthesized effects. Persian captions in the main version.",
+      "clips": [
+        [
+          "enter",
+          0,
+          25,
+          "ورود و مکث"
+        ],
+        [
+          "puff",
+          25,
+          41,
+          "فوت اول در نمای نزدیک"
+        ],
+        [
+          "inhale",
+          41,
+          61,
+          "بالا انداختن دست‌ها و نفس عمیق"
+        ],
+        [
+          "extinguish",
+          61,
+          74,
+          "فوت دوم و دود فتیله"
+        ],
+        [
+          "relief",
+          74,
+          84,
+          "لبخند در تاریکی"
+        ],
+        [
+          "response",
+          84,
+          97,
+          "نمای نزدیک شعله"
+        ],
+        [
+          "blast",
+          97,
+          111,
+          "پرتاب به بیرون قاب"
+        ],
+        [
+          "peek",
+          111,
+          132,
+          "نگاه به دوربین"
+        ],
+        [
+          "duck",
+          132,
+          146,
+          "فوت آخر و بالا آمدن گوش‌ها"
+        ]
+      ],
+      "walk": "remake/candle-v2/walk.js",
+      "clean": "remake/output/Mani-Candle-v2-clean.mp4"
+    },
+    "candle-v3": {
+      "title": "مانی و شمع ۳",
+      "status": "original short, awaiting creative review",
+      "approved": false,
+      "frames": 146,
+      "fps": 12,
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "renderer": "remake/candle-v3/stage.js",
+      "foley": "remake/candle-v3/sound.mjs",
+      "movie": "remake/output/Mani-Candle-v3.mp4",
+      "checks": "remake/candle-v3/qa/check.json",
+      "sheet": "remake/candle-v3/qa/all.jpg",
+      "timingNotes": "Same 146-frame timing and Foley as Candle V2. Autumn cels 82 through 103 for the walk and reaction drawings, adapted First Leaf V3 clothing, cat head and tail, a new cabinet and candle inspired by the colors and line work of Weather Cat V2. Original Persian on-screen dialogue in the main export.",
+      "clips": [
+        [
+          "enter",
+          0,
+          25,
+          "ورود و مکث"
+        ],
+        [
+          "puff",
+          25,
+          41,
+          "فوت اول در نمای نزدیک"
+        ],
+        [
+          "inhale",
+          41,
+          61,
+          "بالا انداختن دست‌ها و نفس عمیق"
+        ],
+        [
+          "extinguish",
+          61,
+          74,
+          "فوت دوم و دود فتیله"
+        ],
+        [
+          "relief",
+          74,
+          84,
+          "لبخند در تاریکی"
+        ],
+        [
+          "response",
+          84,
+          97,
+          "نمای نزدیک شعله"
+        ],
+        [
+          "blast",
+          97,
+          111,
+          "پرتاب به بیرون قاب"
+        ],
+        [
+          "peek",
+          111,
+          132,
+          "نگاه به دوربین"
+        ],
+        [
+          "duck",
+          132,
+          146,
+          "فوت آخر و بالا آمدن گوش‌ها"
+        ]
+      ],
+      "clean": "remake/output/Mani-Candle-v3-clean.mp4",
+      "art": "remake/candle-v3/art.js",
+      "design": "remake/candle-v3/qa/design.jpg"
+    },
+    "birthday-s01": {
+      "title": "تولد مانی | چرا روشنش کردیم؟",
+      "status": "Superseded by birthday-s01-cat",
+      "approved": false,
+      "frames": 83,
+      "fps": 12,
+      "span": [
+        0,
+        83
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "renderer": "remake/birthday/stage.js",
+      "movie": "remake/output/Birthday-S01.mp4",
+      "clean": "remake/output/Birthday-S01-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday/qa/check.json",
+      "sheet": "remake/birthday/qa/all.jpg",
+      "design": "remake/birthday/qa/design.jpg",
+      "clips": [
+        [
+          "cake",
+          0,
+          11,
+          "ورود کیک"
+        ],
+        [
+          "place",
+          11,
+          24,
+          "گذاشتن شمع"
+        ],
+        [
+          "light",
+          24,
+          40,
+          "روشن کردن و نفس گرفتن"
+        ],
+        [
+          "blow",
+          40,
+          51,
+          "فوت و دود"
+        ],
+        [
+          "question",
+          51,
+          83,
+          "اشاره به فتیله و نگاه به دوربین"
+        ]
+      ]
+    },
+    "birthday-s01-cat": {
+      "title": "تولد مانی | چرا روشنش کردیم؟ | بدون هودی",
+      "status": "Sequence 01 awaiting review",
+      "approved": false,
+      "frames": 83,
+      "fps": 12,
+      "span": [
+        0,
+        83
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "renderer": "remake/birthday-cat/stage.js",
+      "movie": "remake/output/Birthday-S01-cat.mp4",
+      "clean": "remake/output/Birthday-S01-cat-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-cat/qa/check.json",
+      "sheet": "remake/birthday-cat/qa/all.jpg",
+      "design": "remake/birthday-cat/qa/design.jpg",
+      "clips": [
+        [
+          "cake",
+          0,
+          11,
+          "ورود کیک"
+        ],
+        [
+          "place",
+          11,
+          24,
+          "گذاشتن شمع"
+        ],
+        [
+          "light",
+          24,
+          40,
+          "روشن کردن و نفس گرفتن"
+        ],
+        [
+          "blow",
+          40,
+          51,
+          "فوت و دود"
+        ],
+        [
+          "question",
+          51,
+          83,
+          "اشاره به فتیله و نگاه به دوربین"
+        ]
+      ],
+      "characterDirection": "مانی در همهٔ سکانس‌های تولد، از جمله کودکی، بدون هودی و با بدن مشکی باریک مطابق مدل گربه باشد.",
+      "comparison": "remake/birthday-cat/qa/compare.jpg",
+      "timingNotes": "Same 83 frames, fork positions and decoded audio as S01. Torso aligned to head and forearms to fork grip in both shots."
+    },
+    "birthday-s02": {
+      "title": "تولد مانی | برگردیم عقب و شمع‌های محافظ",
+      "status": "Superseded by birthday-s02-v2",
+      "approved": false,
+      "frames": 104,
+      "fps": 12,
+      "span": [
+        0,
+        104
+      ],
+      "filmFrames": [
+        83,
+        187
+      ],
+      "sourceSamples": [
+        332000,
+        748000
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "characterDirection": "مانی بچه بدون هودی، با کلاه کوچک تولد بین گوش‌ها",
+      "renderer": "remake/birthday-s02/stage.js",
+      "movie": "remake/output/Birthday-S02.mp4",
+      "clean": "remake/output/Birthday-S02-clean.mp4",
+      "combined": "remake/output/Birthday-S01-S02.mp4",
+      "combinedClean": "remake/output/Birthday-S01-S02-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-s02/qa/check.json",
+      "combinedChecks": "remake/birthday-s02/qa/joined.json",
+      "sheet": "remake/birthday-s02/qa/all.jpg",
+      "design": "remake/birthday-s02/qa/design.jpg",
+      "joinSheet": "remake/birthday-s02/qa/transition.jpg",
+      "timingNotes": "The first pose matches S01-cat frame 82. Shorten near whiskers while lifting fork. The next shot starts on frame 187 with three candles, a wet chair and the fork in the right of frame relative to the cat.",
+      "clips": [
+        [
+          "rewind",
+          0,
+          7,
+          "برگشت دود و شعله"
+        ],
+        [
+          "reveal",
+          7,
+          21,
+          "باز شدن قاب تا پنجره"
+        ],
+        [
+          "child",
+          21,
+          36,
+          "بالا پریدن بچه‌مانی"
+        ],
+        [
+          "cake",
+          36,
+          43,
+          "خم شدن به سمت کیک"
+        ],
+        [
+          "candles",
+          43,
+          58,
+          "دو شمع دیگر"
+        ],
+        [
+          "cloud",
+          58,
+          78,
+          "چنگال بالا و ابر تیره"
+        ],
+        [
+          "gust",
+          78,
+          88,
+          "باد شعله‌ها و جابه‌جایی ابر"
+        ],
+        [
+          "rain",
+          88,
+          104,
+          "باران روی صندلی خالی"
+        ]
+      ]
+    },
+    "birthday-s02-v2": {
+      "title": "تولد مانی | برگردیم عقب و شمع‌های محافظ | کلاه بن‌تن و پرتاب آتش",
+      "status": "Sequence 02 v2 awaiting review",
+      "approved": false,
+      "frames": 104,
+      "fps": 12,
+      "span": [
+        0,
+        104
+      ],
+      "filmFrames": [
+        83,
+        187
+      ],
+      "sourceSamples": [
+        332000,
+        748000
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "characterDirection": "مانی بدون هودی، با کلاه تولد سبز بن‌تن و نشان ساعت بین گوش‌ها. در ادامهٔ تولد همین طرح حفظ شود.",
+      "renderer": "remake/birthday-s02-v2/stage.js",
+      "movie": "remake/output/Birthday-S02-v2.mp4",
+      "clean": "remake/output/Birthday-S02-v2-clean.mp4",
+      "combined": "remake/output/Birthday-S01-S02-v2.mp4",
+      "combinedClean": "remake/output/Birthday-S01-S02-v2-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-s02-v2/qa/check.json",
+      "combinedChecks": "remake/birthday-s02-v2/qa/joined.json",
+      "sheet": "remake/birthday-s02-v2/qa/all.jpg",
+      "design": "remake/birthday-s02-v2/qa/design.jpg",
+      "joinSheet": "remake/birthday-s02-v2/qa/transition.jpg",
+      "timingNotes": "The first pose matches S01-cat frame 82. Shorten near whiskers while lifting fork. The next shot starts on frame 187 with three candles, a wet chair and the fork in the right of frame relative to the cat.",
+      "clips": [
+        [
+          "rewind",
+          0,
+          7,
+          "برگشت دود و شعله"
+        ],
+        [
+          "reveal",
+          7,
+          21,
+          "نمای باز کودکی و کلاه سبز"
+        ],
+        [
+          "child",
+          21,
+          36,
+          "بالا پریدن بچه‌مانی"
+        ],
+        [
+          "cake",
+          36,
+          43,
+          "خم شدن به سمت کیک"
+        ],
+        [
+          "candles",
+          43,
+          58,
+          "دو شمع دیگر"
+        ],
+        [
+          "cloud",
+          58,
+          75,
+          "چنگال بالا و ابر تیره"
+        ],
+        [
+          "fireballs",
+          75,
+          88,
+          "سه پرتاب آتش و عقب رفتن ابر"
+        ],
+        [
+          "rain",
+          88,
+          104,
+          "باران روی صندلی خالی"
+        ]
+      ],
+      "fireFrames": [
+        75,
+        78,
+        81
+      ],
+      "hitFrames": [
+        79,
+        82,
+        85
+      ],
+      "hatReferences": [
+        "https://jiggles.lk/products/ben-10-theme-hats",
+        "https://www.decentballoons.com/ben-10-birthday-cap"
+      ]
+    },
+    "birthday-s03": {
+      "title": "تولد مانی | نه، هنوز",
+      "status": "Superseded by birthday-s03-night",
+      "approved": false,
+      "frames": 76,
+      "fps": 12,
+      "span": [
+        0,
+        76
+      ],
+      "filmFrames": [
+        187,
+        263
+      ],
+      "sourceSamples": [
+        748000,
+        1052000
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "characterDirection": "بچه‌مانی بدون هودی، با کلاه سبز بن‌تن. بزرگ‌تر با پنجهٔ کرم و دست راه‌راه نارنجی.",
+      "renderer": "remake/birthday-s03/stage.js",
+      "movie": "remake/output/Birthday-S03.mp4",
+      "clean": "remake/output/Birthday-S03-clean.mp4",
+      "combined": "remake/output/Birthday-S01-S03.mp4",
+      "combinedClean": "remake/output/Birthday-S01-S03-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-s03/qa/check.json",
+      "combinedChecks": "remake/birthday-s03/qa/joined.json",
+      "sheet": "remake/birthday-s03/qa/all.jpg",
+      "design": "remake/birthday-s03/qa/design.jpg",
+      "joinSheet": "remake/birthday-s03/qa/transition.jpg",
+      "timingNotes": "Hold the wrist and move the pupils on frames 23–24. At film frame 263 the next shot starts in moonlight with three short candles and the fork held above the left cream tuft.",
+      "clips": [
+        [
+          "ask",
+          0,
+          10,
+          "بالا بردن چنگال با سؤال"
+        ],
+        [
+          "reach",
+          10,
+          19,
+          "چرخش چنگال نزدیک خامه"
+        ],
+        [
+          "catch",
+          19,
+          23,
+          "گرفتن مچ روی نه"
+        ],
+        [
+          "look",
+          23,
+          31,
+          "نگاه به پنجه روی هنوز"
+        ],
+        [
+          "letGo",
+          31,
+          39,
+          "رها کردن و باز شدن قاب"
+        ],
+        [
+          "wait",
+          39,
+          76,
+          "غروب و کوتاه شدن شمع‌ها"
+        ]
+      ]
+    },
+    "birthday-s03-night": {
+      "title": "تولد مانی | نه، هنوز | خاموشی چراغ اتاق",
+      "status": "Superseded by birthday-s03-dusk",
+      "approved": false,
+      "frames": 76,
+      "fps": 12,
+      "span": [
+        0,
+        76
+      ],
+      "filmFrames": [
+        187,
+        263
+      ],
+      "sourceSamples": [
+        748000,
+        1052000
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "characterDirection": "بچه‌مانی بدون هودی، با کلاه سبز بن‌تن. بزرگ‌تر با پنجهٔ کرم و دست راه‌راه نارنجی.",
+      "renderer": "remake/birthday-s03-night/stage.js",
+      "movie": "remake/output/Birthday-S03-night.mp4",
+      "clean": "remake/output/Birthday-S03-night-clean.mp4",
+      "combined": "remake/output/Birthday-S01-S03-night.mp4",
+      "combinedClean": "remake/output/Birthday-S01-S03-night-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-s03-night/qa/check.json",
+      "combinedChecks": "remake/birthday-s03-night/qa/joined.json",
+      "sheet": "remake/birthday-s03-night/qa/all.jpg",
+      "design": "remake/birthday-s03-night/qa/design.jpg",
+      "joinSheet": "remake/birthday-s03-night/qa/transition.jpg",
+      "timingNotes": "Hold the wrist and move the pupils on frames 23–24. At film frame 263 the next shot starts in moonlight with three short candles and the fork held above the left cream tuft. Keep the room light off in the next shot. Use afterDark(75) for the starting lighting and retain the fork position.",
+      "clips": [
+        [
+          "ask",
+          0,
+          10,
+          "بالا بردن چنگال با سؤال"
+        ],
+        [
+          "reach",
+          10,
+          19,
+          "چرخش چنگال نزدیک خامه"
+        ],
+        [
+          "catch",
+          19,
+          23,
+          "گرفتن مچ روی نه"
+        ],
+        [
+          "look",
+          23,
+          31,
+          "نگاه به پنجه روی هنوز"
+        ],
+        [
+          "letGo",
+          31,
+          39,
+          "رها کردن و باز شدن قاب"
+        ],
+        [
+          "wait",
+          39,
+          58,
+          "غروب و کوتاه شدن شمع‌ها"
+        ],
+        [
+          "lightsOut",
+          58,
+          76,
+          "خاموشی چراغ اتاق، نور شمع‌ها روی مانی و نور ماه از پنجره"
+        ]
+      ]
+    },
+    "birthday-s03-dusk": {
+      "title": "تولد مانی | نه، هنوز | غروب تدریجی",
+      "status": "Sequence 03 gradual dusk awaiting review",
+      "approved": false,
+      "frames": 76,
+      "fps": 12,
+      "span": [
+        0,
+        76
+      ],
+      "filmFrames": [
+        187,
+        263
+      ],
+      "sourceSamples": [
+        748000,
+        1052000
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "characterDirection": "بچه‌مانی بدون هودی، با کلاه سبز بن‌تن. بزرگ‌تر با پنجهٔ کرم و دست راه‌راه نارنجی.",
+      "renderer": "remake/birthday-s03-dusk/stage.js",
+      "movie": "remake/output/Birthday-S03-dusk.mp4",
+      "clean": "remake/output/Birthday-S03-dusk-clean.mp4",
+      "combined": "remake/output/Birthday-S01-S03-dusk.mp4",
+      "combinedClean": "remake/output/Birthday-S01-S03-dusk-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-s03-dusk/qa/check.json",
+      "combinedChecks": "remake/birthday-s03-dusk/qa/joined.json",
+      "sheet": "remake/birthday-s03-dusk/qa/all.jpg",
+      "design": "remake/birthday-s03-dusk/qa/design.jpg",
+      "joinSheet": "remake/birthday-s03-dusk/qa/transition.jpg",
+      "timingNotes": "Hold the wrist and move the pupils on frames 23–24. At film frame 263 the next shot starts in moonlight with three short candles and the fork held above the left cream tuft. Keep the room light off in the next shot. Use afterDark(75) for the starting lighting and retain the fork position. Fade lighting with smoothstep between frames 39 and 69. The 100x80 wall sample peak luma change dropped from 112 to 8 per frame.",
+      "clips": [
+        [
+          "ask",
+          0,
+          10,
+          "بالا بردن چنگال با سؤال"
+        ],
+        [
+          "reach",
+          10,
+          19,
+          "چرخش چنگال نزدیک خامه"
+        ],
+        [
+          "catch",
+          19,
+          23,
+          "گرفتن مچ روی نه"
+        ],
+        [
+          "look",
+          23,
+          31,
+          "نگاه به پنجه روی هنوز"
+        ],
+        [
+          "letGo",
+          31,
+          39,
+          "رها کردن و باز شدن قاب"
+        ],
+        [
+          "dusk",
+          39,
+          69,
+          "تاریک شدن تدریجی اتاق از غروب تا بالا آمدن ماه"
+        ],
+        [
+          "night",
+          69,
+          76,
+          "نور شمع و ماه"
+        ]
+      ],
+      "lumaCheck": "remake/birthday-s03-dusk/qa/luma.json"
+    },
+    "birthday-s04": {
+      "title": "تولد مانی | آرزوی خیلی مشخص",
+      "status": "Sequence 04 awaiting review",
+      "approved": false,
+      "frames": 69,
+      "fps": 12,
+      "span": [
+        0,
+        69
+      ],
+      "filmFrames": [
+        263,
+        332
+      ],
+      "sourceSamples": [
+        1052000,
+        1328000
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "characterDirection": "بچه‌مانی بدون هودی، با کلاه سبز بن‌تن و نگاه جدی.",
+      "renderer": "remake/birthday-s04/stage.js",
+      "movie": "remake/output/Birthday-S04.mp4",
+      "clean": "remake/output/Birthday-S04-clean.mp4",
+      "combined": "remake/output/Birthday-S01-S04.mp4",
+      "combinedClean": "remake/output/Birthday-S01-S04-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-s04/qa/check.json",
+      "combinedChecks": "remake/birthday-s04/qa/joined.json",
+      "sheet": "remake/birthday-s04/qa/all.jpg",
+      "design": "remake/birthday-s04/qa/design.jpg",
+      "joinSheet": "remake/birthday-s04/qa/transition.jpg",
+      "timingNotes": "Open on birthday-s03-dusk frame 75. Fork hits the wish on local frame 57. Match the wisp at (514,264) above the empty fork to a funnel of the steamship at film frame 332.",
+      "clips": [
+        [
+          "wick",
+          0,
+          6,
+          "خاموش شدن شمع‌ها"
+        ],
+        [
+          "smoke",
+          6,
+          17,
+          "دنبال کردن دود"
+        ],
+        [
+          "slice",
+          17,
+          31,
+          "شکل گرفتن کیک و گیلاس"
+        ],
+        [
+          "hold",
+          31,
+          41,
+          "مکث روی آرزو"
+        ],
+        [
+          "wish",
+          41,
+          54,
+          "جواب جدی مانی"
+        ],
+        [
+          "pierce",
+          54,
+          59,
+          "عبور چنگال از کیک دودی"
+        ],
+        [
+          "dissolve",
+          59,
+          69,
+          "محو شدن کیک و باقی ماندن یک رشته دود"
+        ]
+      ]
+    },
+    "birthday-s05": {
+      "title": "تولد مانی | سفر رسم تولد و تکثیر جشن‌ها",
+      "status": "Previous cut preserved for comparison",
+      "approved": false,
+      "frames": 74,
+      "fps": 12,
+      "span": [
+        0,
+        74
+      ],
+      "filmFrames": [
+        332,
+        406
+      ],
+      "sourceSamples": [
+        1328000,
+        1624000
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "characterDirection": "گربهٔ مشکی روی عرشه، مانی با کلاه سبز بن‌تن وسط جشن‌ها",
+      "renderer": "remake/birthday-s05/stage.js",
+      "movie": "remake/output/Birthday-S05.mp4",
+      "clean": "remake/output/Birthday-S05-clean.mp4",
+      "combined": "remake/output/Birthday-S01-S05.mp4",
+      "combinedClean": "remake/output/Birthday-S01-S05-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-s05/qa/check.json",
+      "combinedChecks": "remake/birthday-s05/qa/joined.json",
+      "sheet": "remake/birthday-s05/qa/all.jpg",
+      "design": "remake/birthday-s05/qa/design.jpg",
+      "joinSheet": "remake/birthday-s05/qa/transition.jpg",
+      "timingNotes": "Starts on S04 frame 68. Suitcase opens on the pier and the central candle cuts to the conveyor. The next sequence starts at frame 406 with the cake beat from S01.",
+      "clips": [
+        [
+          "ship",
+          0,
+          14,
+          "دودکش و کشتی بخار"
+        ],
+        [
+          "luggage",
+          14,
+          23,
+          "چمدان‌ها و کیک"
+        ],
+        [
+          "pier",
+          23,
+          39,
+          "رسیدن به آمریکا و باز شدن چمدان"
+        ],
+        [
+          "production",
+          39,
+          58,
+          "تولید شمع‌ها"
+        ],
+        [
+          "parties",
+          58,
+          74,
+          "تکثیر جشن‌ها"
+        ]
+      ]
+    },
+    "birthday-s05-v2": {
+      "title": "تولد مانی | سفر رسم تولد با بازی مانی",
+      "status": "Superseded by birthday-s05-v3",
+      "approved": false,
+      "frames": 74,
+      "fps": 12,
+      "span": [
+        0,
+        74
+      ],
+      "filmFrames": [
+        332,
+        406
+      ],
+      "sourceSamples": [
+        1328000,
+        1624000
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "characterDirection": "گربهٔ مشکی روی عرشه، مانی با کلاه سبز بن‌تن وسط جشن‌ها",
+      "renderer": "remake/birthday-s05-v2/stage.js",
+      "movie": "remake/output/Birthday-S05-v2.mp4",
+      "clean": "remake/output/Birthday-S05-v2-clean.mp4",
+      "combined": "remake/output/Birthday-S01-S05-v2.mp4",
+      "combinedClean": "remake/output/Birthday-S01-S05-v2-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-s05-v2/qa/check.json",
+      "combinedChecks": "remake/birthday-s05-v2/qa/joined.json",
+      "sheet": "remake/birthday-s05-v2/qa/all.jpg",
+      "design": "remake/birthday-s05-v2/qa/design.jpg",
+      "joinSheet": "remake/birthday-s05-v2/qa/transition.jpg",
+      "timingNotes": "Preserves the prior 74 frames and AAC. Weather poses 17–31 guide the trunk reach and torso rise. Poses from 211–237 are retimed around four lever pulls. Autumn 115 informs the sea horizon, palette and wave. Next starts at film frame 406.",
+      "clips": [
+        [
+          "ship",
+          0,
+          14,
+          "کشتی در قاب باز ساحل"
+        ],
+        [
+          "cases",
+          14,
+          18,
+          "عبور چمدان‌ها"
+        ],
+        [
+          "unpack",
+          18,
+          26,
+          "خم شدن و کنار زدن لباس‌ها"
+        ],
+        [
+          "lift",
+          26,
+          39,
+          "درآوردن کیک و مکث"
+        ],
+        [
+          "press",
+          39,
+          58,
+          "فشار دادن اهرم و تولید شمع"
+        ],
+        [
+          "celebrate",
+          58,
+          74,
+          "پرش و تکثیر جشن‌ها"
+        ]
+      ],
+      "comparison": "remake/output/Birthday-S05-v2-comparison.mp4",
+      "referenceSheet": "remake/birthday-s05-v2/qa/references.jpg",
+      "movements": "remake/weather-v2/poses.js"
+    },
+    "birthday-s05-v3": {
+      "title": "تولد مانی | سفر رسم تولد با ظاهر ثابت مانی",
+      "status": "Sequence 05 character continuity revision awaiting review",
+      "approved": false,
+      "frames": 74,
+      "fps": 12,
+      "span": [
+        0,
+        74
+      ],
+      "filmFrames": [
+        332,
+        406
+      ],
+      "sourceSamples": [
+        1328000,
+        1624000
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "characterDirection": "همان چهره و کلاه سبز بن‌تن سکانس چهارم روی عرشه، کنار چمدان، پشت دستگاه و در جشن. مانی بدون هودی با چشمان نیمه‌باز و دم قلابی.",
+      "renderer": "remake/birthday-s05-v3/stage.js",
+      "movie": "remake/output/Birthday-S05-v3.mp4",
+      "clean": "remake/output/Birthday-S05-v3-clean.mp4",
+      "combined": "remake/output/Birthday-S01-S05-v3.mp4",
+      "combinedClean": "remake/output/Birthday-S01-S05-v3-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-s05-v3/qa/check.json",
+      "combinedChecks": "remake/birthday-s05-v3/qa/joined.json",
+      "sheet": "remake/birthday-s05-v3/qa/all.jpg",
+      "design": "remake/birthday-s05-v3/qa/design.jpg",
+      "joinSheet": "remake/birthday-s05-v3/qa/transition.jpg",
+      "timingNotes": "Preserves the prior 74 frames and AAC. Weather poses 17–31 guide the trunk reach and torso rise. Poses from 211–237 are retimed around four lever pulls. Autumn 115 informs the sea horizon, palette and wave. Next starts at film frame 406.",
+      "clips": [
+        [
+          "ship",
+          0,
+          14,
+          "کشتی در قاب باز ساحل"
+        ],
+        [
+          "cases",
+          14,
+          18,
+          "عبور چمدان‌ها"
+        ],
+        [
+          "unpack",
+          18,
+          26,
+          "خم شدن و کنار زدن لباس‌ها"
+        ],
+        [
+          "lift",
+          26,
+          39,
+          "درآوردن کیک و مکث"
+        ],
+        [
+          "press",
+          39,
+          58,
+          "فشار دادن اهرم و تولید شمع"
+        ],
+        [
+          "celebrate",
+          58,
+          74,
+          "پرش و تکثیر جشن‌ها"
+        ]
+      ],
+      "movements": "remake/weather-v2/poses.js"
+    },
+    "birthday-s06": {
+      "title": "تولد مانی | قانون یک فوت",
+      "status": "Sequence 06 awaiting review",
+      "approved": false,
+      "frames": 80,
+      "fps": 12,
+      "span": [
+        0,
+        80
+      ],
+      "filmFrames": [
+        406,
+        486
+      ],
+      "sourceSamples": [
+        1624000,
+        1944000
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "characterDirection": "مانی بدون هودی با همان صورت و کلاه سبز بن‌تن سکانس پنجم، نسخهٔ سوم. در پایان فقط لپ‌های مانی باد می‌کنند.",
+      "renderer": "remake/birthday-s06/stage.js",
+      "movie": "remake/output/Birthday-S06.mp4",
+      "clean": "remake/output/Birthday-S06-clean.mp4",
+      "combined": "remake/output/Birthday-S01-S06.mp4",
+      "combinedClean": "remake/output/Birthday-S01-S06-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-s06/qa/check.json",
+      "combinedChecks": "remake/birthday-s06/qa/joined.json",
+      "sheet": "remake/birthday-s06/qa/all.jpg",
+      "design": "remake/birthday-s06/qa/design.jpg",
+      "joinSheet": "remake/birthday-s06/qa/transition.jpg",
+      "timingNotes": "Cues at 2, 5, 8, 12. Weather poses 116–134 for the look up and 252–259 for the foot plant. Fork meets tabletop at 55 and releases at 58. Feet plant at 61 and 64. Finger accents 62–64. Hold the body and flames at 73 while cheeks fill. Begin the next shot at film frame 486 with sample 1944000, just before the recorded breath. Reuse the last pose, table, fork and nine wicks, leaving the far right candle (index 8) for the glass.",
+      "clips": [
+        [
+          "match",
+          0,
+          2,
+          "اتصال به جشن‌ها"
+        ],
+        [
+          "cake",
+          2,
+          5,
+          "کیک و خامه"
+        ],
+        [
+          "flame",
+          5,
+          8,
+          "فتیله و شعله"
+        ],
+        [
+          "wish",
+          8,
+          12,
+          "بستن چشم‌ها"
+        ],
+        [
+          "bend",
+          12,
+          22,
+          "خم شدن و برگشتن شعله‌ها"
+        ],
+        [
+          "reveal",
+          22,
+          31,
+          "نمای باز کیک با نه شمع"
+        ],
+        [
+          "rule",
+          31,
+          50,
+          "بالا آمدن یک انگشت و نگاه مانی"
+        ],
+        [
+          "fork",
+          50,
+          58,
+          "گذاشتن چنگال روی میز"
+        ],
+        [
+          "plant",
+          58,
+          67,
+          "محکم کردن پاها و تأکید روی یک فوت"
+        ],
+        [
+          "inhale",
+          67,
+          73,
+          "نفس گرفتن"
+        ],
+        [
+          "pause",
+          73,
+          80,
+          "باد شدن لپ‌ها در سکوت"
+        ]
+      ],
+      "movements": "remake/weather-v2/poses.js"
+    },
+    "birthday-s07": {
+      "title": "تولد مانی | تقلب کوچک و برگشت به امروز",
+      "status": "Sequence 07 awaiting review",
+      "approved": false,
+      "frames": 65,
+      "fps": 12,
+      "span": [
+        0,
+        65
+      ],
+      "filmFrames": [
+        486,
+        551
+      ],
+      "sourceSamples": [
+        1944000,
+        2204000
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "characterDirection": "مانی کودک از آخرین ژست سکانس ششم با همان کلاه سبز، سبیل‌ها و دم قلابی شروع می‌کند. پس از کات از لبهٔ لیوان به لنز، مانی امروز مثل قاب اول بدون کلاه و بدون هودی است.",
+      "renderer": "remake/birthday-s07/stage.js",
+      "movie": "remake/output/Birthday-S07.mp4",
+      "clean": "remake/output/Birthday-S07-clean.mp4",
+      "combined": "remake/output/Birthday-S01-S07.mp4",
+      "combinedClean": "remake/output/Birthday-S01-S07-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-s07/qa/check.json",
+      "combinedChecks": "remake/birthday-s07/qa/joined.json",
+      "sheet": "remake/birthday-s07/qa/all.jpg",
+      "design": "remake/birthday-s07/qa/design.jpg",
+      "joinSheet": "remake/birthday-s07/qa/transition.jpg",
+      "timingNotes": "First frame reuses S06 frame 79. Retain the recorded breath. Start bending by wick x at frames 2–10. The far right flame recovers on 12. Glance left 14–15 and right 16–17. Tie the reaching arm to the same glass pivot at 18–26. Rim meets icing on 24 and settles on 26. Weather 27–31 drives the recoil. Match the 398px rim and lens at (360,612) on 46/47. Reuse today(64) and the five lit candles, keep the phone corner at the lower right for the next shot at film frame 551, sample 2204000.",
+      "clips": [
+        [
+          "blow",
+          0,
+          12,
+          "فوت و خاموشی هشت شمع"
+        ],
+        [
+          "last",
+          12,
+          14,
+          "برگشت شعلهٔ آخر"
+        ],
+        [
+          "look",
+          14,
+          18,
+          "نگاه به دو طرف"
+        ],
+        [
+          "cover",
+          18,
+          26,
+          "گذاشتن لیوان روی شمع"
+        ],
+        [
+          "caught",
+          26,
+          37,
+          "واکنش به این حساب نیست"
+        ],
+        [
+          "rim",
+          37,
+          47,
+          "نزدیک شدن به لبهٔ لیوان"
+        ],
+        [
+          "lens",
+          47,
+          54,
+          "کات به لنز و پایین رفتن گوشی"
+        ],
+        [
+          "today",
+          54,
+          65,
+          "برگشت به میز آغاز فیلم"
+        ]
+      ],
+      "movements": "remake/weather-v2/poses.js"
+    },
+    "birthday-s08": {
+      "title": "تولد مانی | صبر کن، هنوز عکس نگرفتم که!",
+      "status": "Final sequence and full film rendered, awaiting review",
+      "approved": false,
+      "frames": 90,
+      "fps": 12,
+      "span": [
+        0,
+        90
+      ],
+      "filmFrames": [
+        551,
+        641
+      ],
+      "sourceSamples": [
+        2204000,
+        2561856
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "characterDirection": "مانی امروز مثل نمای آخر سکانس هفتم، بدون هودی و کلاه. لپ‌ها هنگام توقف باد کرده‌اند و چنگال تا عکس آخر از کیک فاصله دارد.",
+      "renderer": "remake/birthday-s08/stage.js",
+      "movie": "remake/output/Birthday-S08.mp4",
+      "clean": "remake/output/Birthday-S08-clean.mp4",
+      "combined": "remake/output/Birthday-S01-S08.mp4",
+      "combinedClean": "remake/output/Birthday-S01-S08-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-s08/qa/check.json",
+      "combinedChecks": "remake/birthday-s08/qa/joined.json",
+      "sheet": "remake/birthday-s08/qa/all.jpg",
+      "design": "remake/birthday-s08/qa/design.jpg",
+      "joinSheet": "remake/birthday-s08/qa/transition.jpg",
+      "timingNotes": "Clean S07 frame 64 and clean S08 frame 0 match before encoding. Weather 252–254 drive recoil. Phone jumps on 44, lands on 49. Only pupils move on 51–52. Screen view at 59. Thumb contacts shutter on 81. Flash at 82 coincides with original laugh. Six still frames 84–89 reuse frame 81. Keep all five flames lit and all remaining samples, then append 2144 silent samples to align with 12 fps.",
+      "clips": [
+        [
+          "fork",
+          0,
+          10,
+          "بالا آمدن چنگال"
+        ],
+        [
+          "candles",
+          10,
+          20,
+          "نگاه به شمع‌ها"
+        ],
+        [
+          "inhale",
+          20,
+          28,
+          "نفس گرفتن"
+        ],
+        [
+          "lean",
+          28,
+          34,
+          "خم شدن به طرف کیک"
+        ],
+        [
+          "suspend",
+          34,
+          44,
+          "لرزش سبیل‌ها"
+        ],
+        [
+          "stop",
+          44,
+          51,
+          "ورود گوشی و توقف مانی"
+        ],
+        [
+          "pupils",
+          51,
+          59,
+          "نگاه به گوشی"
+        ],
+        [
+          "camera",
+          59,
+          81,
+          "قاب دوربین و نزدیک شدن پنجه"
+        ],
+        [
+          "flash",
+          81,
+          84,
+          "ثبت عکس همراه خنده"
+        ],
+        [
+          "still",
+          84,
+          90,
+          "عکس نهایی"
+        ]
+      ],
+      "movements": "remake/weather-v2/poses.js",
+      "endPadSamples": 2144,
+      "holdCheck": "remake/birthday-s08/qa/hold.json",
+      "photo": "remake/output/Birthday-photo.png"
+    },
+    "birthday-film-v2": {
+      "title": "تولد مانی | نسخهٔ دوم فیلم کامل",
+      "status": "Separate full redesign, outside intended scope. Use birthday-s08-v2 with original first seven sequences.",
+      "approved": false,
+      "frames": 641,
+      "fps": 12,
+      "span": [
+        0,
+        641
+      ],
+      "filmFrames": [
+        0,
+        641
+      ],
+      "sourceSamples": [
+        0,
+        2561856
+      ],
+      "endPadSamples": 2144,
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "renderer": "remake/birthday-v2/stage.js",
+      "present": "remake/birthday-v2/present.js",
+      "movie": "remake/output/Birthday-Film-v2.mp4",
+      "clean": "remake/output/Birthday-Film-v2-clean.mp4",
+      "comparison": "remake/output/Birthday-Film-v2-compare.mp4",
+      "comparisonLayout": "New left, previous right. Aligned by frame number with one copy of the voice.",
+      "photo": "remake/output/Birthday-Film-v2-photo.png",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-v2/qa/check.json",
+      "sheet": "remake/birthday-v2/qa/scan.jpg",
+      "design": "remake/birthday-v2/qa/design.jpg",
+      "comparisonSheet": "remake/birthday-v2/qa/comparison.jpg",
+      "movements": "remake/weather-v2/poses.js",
+      "motionSheet": "remake/birthday-v2/qa/motion.jpg",
+      "timingNotes": "Weather 26–31 guide the trunk bend, 116–134 the head tilt, 211–237 the reach and 252–254 the recoil. Keep feet visible on the ground line, bend the trunk before a reach and let the tail follow. Autumn colour fields and horizon lines guide the rooms. Keep the folded ear, the cloud volleys, gradual dusk and the glass match cut. Locked voice across all three encodes.",
+      "clips": [
+        [
+          "s1",
+          0,
+          83,
+          "کیک و فوت اول"
+        ],
+        [
+          "s2",
+          83,
+          187,
+          "کودکی و ابر"
+        ],
+        [
+          "s3",
+          187,
+          263,
+          "پنجه و غروب"
+        ],
+        [
+          "s4",
+          263,
+          332,
+          "آرزوی مانی"
+        ],
+        [
+          "s5",
+          332,
+          406,
+          "سفر و کارگاه"
+        ],
+        [
+          "s6",
+          406,
+          486,
+          "قانون یک فوت"
+        ],
+        [
+          "s7",
+          486,
+          551,
+          "لیوان و بازگشت"
+        ],
+        [
+          "s8",
+          551,
+          641,
+          "عکس تولد"
+        ]
+      ]
+    },
+    "birthday-s08-v2": {
+      "title": "تولد مانی | صبر کن، هنوز عکس نگرفتم که!",
+      "status": "Ending-only revision awaiting review",
+      "approved": false,
+      "frames": 90,
+      "fps": 12,
+      "span": [
+        0,
+        90
+      ],
+      "filmFrames": [
+        551,
+        641
+      ],
+      "sourceSamples": [
+        2204000,
+        2561856
+      ],
+      "modelSheet": "remake/leaf-cat/reference.jpg",
+      "rig": "remake/sculpt-v2/cat-rig.js",
+      "characterDirection": "مانی امروز مثل نمای آخر سکانس هفتم، بدون هودی و کلاه. لپ‌ها هنگام توقف باد کرده‌اند و چنگال تا عکس آخر از کیک فاصله دارد.",
+      "renderer": "remake/birthday-s08-v2/stage.js",
+      "movie": "remake/output/Birthday-S08-v2.mp4",
+      "clean": "remake/output/Birthday-S08-v2-clean.mp4",
+      "combined": "remake/output/Birthday-S01-S08-ending-v2.mp4",
+      "combinedClean": "remake/output/Birthday-S01-S08-ending-v2-clean.mp4",
+      "voice": "remake/birthday/audio/voice.wav",
+      "editMap": "remake/birthday/audio/cuts.json",
+      "script": "scripts/birthday-candles/script-v1.pdf",
+      "checks": "remake/birthday-s08-v2/qa/check.json",
+      "combinedChecks": "remake/birthday-s08-v2/qa/joined.json",
+      "sheet": "remake/birthday-s08-v2/qa/all.jpg",
+      "design": "remake/birthday-s08-v2/qa/design.jpg",
+      "joinSheet": "remake/birthday-s08-v2/qa/transition.jpg",
+      "timingNotes": "Cut to the wide shot at frame 551. Frames 0 through 550 and audio verified against original S01-S08. Phone close-up at local frame 49. Flash 82, still 84-89.",
+      "clips": [
+        [
+          "fork",
+          0,
+          10,
+          "بالا آمدن چنگال"
+        ],
+        [
+          "candles",
+          10,
+          20,
+          "نگاه به شمع‌ها"
+        ],
+        [
+          "inhale",
+          20,
+          28,
+          "نفس گرفتن"
+        ],
+        [
+          "lean",
+          28,
+          34,
+          "خم شدن به طرف کیک"
+        ],
+        [
+          "suspend",
+          34,
+          44,
+          "لرزش سبیل‌ها"
+        ],
+        [
+          "stop",
+          44,
+          51,
+          "ورود گوشی و توقف مانی"
+        ],
+        [
+          "pupils",
+          51,
+          59,
+          "نگاه به گوشی"
+        ],
+        [
+          "camera",
+          59,
+          81,
+          "قاب دوربین و نزدیک شدن پنجه"
+        ],
+        [
+          "flash",
+          81,
+          84,
+          "ثبت عکس همراه خنده"
+        ],
+        [
+          "still",
+          84,
+          90,
+          "عکس نهایی"
+        ]
+      ],
+      "movements": "remake/weather-v2/poses.js",
+      "endPadSamples": 2144,
+      "source": "remake/birthday-v2/s8.js"
+    }
+  }
+}

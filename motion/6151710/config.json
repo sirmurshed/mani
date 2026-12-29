@@ -1,0 +1,184 @@
+{
+ "fps": 12,
+ "total": 369,
+ "shots": [
+  [
+   0,
+   "doors"
+  ],
+  [
+   2,
+   "fruit"
+  ],
+  [
+   12,
+   "wide"
+  ],
+  [
+   21,
+   "vacuum"
+  ],
+  [
+   26,
+   "lift"
+  ],
+  [
+   43,
+   "split"
+  ],
+  [
+   54,
+   "tray"
+  ],
+  [
+   66,
+   "snow"
+  ],
+  [
+   93,
+   "sit"
+  ],
+  [
+   105,
+   "clock"
+  ],
+  [
+   116,
+   "wait"
+  ],
+  [
+   136,
+   "open"
+  ],
+  [
+   140,
+   "rush"
+  ],
+  [
+   144,
+   "crowd"
+  ],
+  [
+   164,
+   "kids"
+  ],
+  [
+   179,
+   "turn"
+  ],
+  [
+   194,
+   "guests"
+  ],
+  [
+   213,
+   "turn2"
+  ],
+  [
+   226,
+   "nuts"
+  ],
+  [
+   249,
+   "turn3"
+  ],
+  [
+   266,
+   "reach"
+  ],
+  [
+   271,
+   "remote"
+  ],
+  [
+   276,
+   "tv"
+  ],
+  [
+   299,
+   "quiet"
+  ],
+  [
+   330,
+   "resume"
+  ],
+  [
+   353,
+   "end"
+  ]
+ ],
+ "palette": [
+  [
+   0,
+   "44527a b16077 f85661 724e4a 444452 845c31 f2323e 7fc45e 6c413b 7cd049 623442 c8ccd0 33333b 1d212f 86cf55 7d7c8a 93c679 4d3333 f7f5f8 370505 381e1b be3743 5f6168 aaacae 325e1e bf9c79 64954e 7d1117 efb697"
+  ],
+  [
+   12,
+   "43517a b15f77 e97ef4 ce43c5 6dcc48 623442 865a34 41414e 704e4c 34343d ef313e 7fc956 f4bef2 e94843 5c402d 301427 945f74 f2b099 d186d6 8dc977 797e7e 0f3b06 a98e9f 581a1d a652a7 310807 fbfafb bfc0c3 d8d5dc 4e8338 641e69"
+  ],
+  [
+   21,
+   "b15f77 43517a 987770 5e7444 f8b590 613441 f9f9fa e87ff2 d5896a 6e3824 d47c60 a77b70 b3f6f6 2d3039 9c5e73 5b5759 3e404a 3e221b c944c1 2d0b18 7a4155 e6dedb 4d2137 756c69 eabfad ab5e43 c7c8cf a8a7a7 c080b6 f57742"
+  ],
+  [
+   43,
+   "b15f77 43517a f3333d ea7ff4 f8b491 ed4a51 6d2f2d c6ddf6 cf43c5 913f39 623543 f7466b f9f9f9 a56159 55222a 280203 947179 7b4f5a 381517 e7b4a0 3a2535 530406 d1505d eee1d2 dc3746 bd343e 8e101d f3bcf0 b7a5b9 ab4fa8"
+  ],
+  [
+   66,
+   "252533 776c64 624e46 413740 2f313a 46454b f9f8fa f5aa40 342925 bc8a6d c9c7c9 665d5b 797d86 a47237 b8b6b9 e6e5ea e3dcd4 aba9ab b3907e 979191 c6862e"
+  ],
+  [
+   93,
+   "b15f77 43517a 42873b 4c5692 98786f 613441 3c3d4a a87b68 f9f8f9 5f5976 b7e9f8 23070c f60049 f3a88b 2a2b3a d68f63 441b1d 9d6375 52804e 7a5354 ab9c62 e1e1d0 6d3b1d ce6d73 365533 7a7a89 122c0e ca0940 aaaaac 8c092c"
+  ],
+  [
+   105,
+   "43517a a8985c 2d1d1a 252c46 242834 88805b a99e74 f3e5cc 141826 fbfcfd 7b746f 2a2108 999282 3e3326 d5d4da 3c445f 57585c 564d38 fbf0e3 43434c 6c6342 e0dfe6 e2d9bf a19da4 b9babd"
+  ],
+  [
+   116,
+   "b26077 43517a 41873b 4c5692 98776f a77b69 3e3e4b 605a75 f9f8f9 613743 b7e9f8 f5014a d58d63 a06476 240609 f2a98d 517f4e 451c1d ab9c62 2e2f41 805655 242328 6b3c1c 335130 7c7c8b ede4d2 092907 bc0a3d b9d3c2 6e0b20"
+  ],
+  [
+   136,
+   "43517a b15f77 714c47 41414f f9f9f9 525d7f 6c403b c3f3f6 c2cbcc f6c1a4 d6d5d7 212731 33353f 777888 382c2a 4c3a37 e9c6b9 141a24 5e5e67 2d1915 f6e7ce afa7a9 b3b7bc 969192 8d6b6e"
+  ],
+  [
+   144,
+   "d5d5d5 43517a b15f77 474755 714d49 545f80 3a3b48 cacacb 7b7a8a 1f232d 2d2e31 e4e3e6 5a595f 4c3836 b7b7b9 a6a5a7 706e72 919091 f6e8ce faf3e8 f5c1a8 342425"
+  ],
+  [
+   164,
+   "f879e6 a8061d a5a1f6 973c35 ed7fda a2c0f3 f5d070 f8a57c f58a7f 31070e f5ead4 411c2a d888cb 746c65 c13645 611415 58453c ab5c9f a694a8 632556 894580 ef5867 ce6abe d3f4d6 e9d58e 7c3838 ca9982 e1b49e 282f53 b07d5a"
+  ],
+  [
+   179,
+   "f7524f f99d7c f9f9f9 ea9e84 faa48a 613e2d faeed5 da5d5c 330502 e5ac9b a36c62 463733 dad8d7 7d3f37 d88c72 776059 461e13 530905 cfa090 2e2622 622519 817973 b28577 a04f43 9d9490 534e4b c74343 b9b7b6 851212"
+  ],
+  [
+   194,
+   "bdf643 619d4a 739961 262625 c8f458 f7db45 f5563e 0c2205 f4ae8d 627d55 cef279 93c1f5 48653a 2a4715 444435 e4eb9a ecbfab f6eac9 69544b fdf3dd b1c77e a69d91 a6ca4b 927a67 b65345 8d079a 5c7912 89a82f 5e1d0e 590e61 f0db66"
+  ],
+  [
+   213,
+   "bc3d3b f9f9f9 fa9d7c 623d2e 230301 a74545 f9a58a e7a48f fbefd2 854f47 3e322f 3e0c05 2c201d dfab9b 4c2017 554a47 73655f ca9d8e cb8872 e3e3de a8705e a98b7f 893431 897a73 691e18 c9c9ca afacaa 949394"
+  ],
+  [
+   226,
+   "f857ae a5614c 33318e f6a086 744b3c e55ea5 efb4a2 c86297 96695e 5a3a35 dad8d7 040421 432c28 211716 e3a392 2c0216 e5bcb1 725b57 f9ebd3 302e6d 3c180f 480627 b54781 aebceb 191946 985479 9b8580 baa5a0 651440 872c5d c98d7c"
+  ],
+  [
+   249,
+   "bd3d3b fa9d7c f9f9f9 603c2d f6a68d e49f89 ae4345 f4f1ec dea99a 340804 575555 322723 f8ead1 944d47 50271d 4f100a 70261e 744942 d48e76 b97e6c 948981 8c3733 996c60 be9588 4d433f d5d2d0 786d68 ae6750 b5b2af"
+  ],
+  [
+   276,
+   "44527a b26178 323232 b06e82 44863d b17b8d 53587a 414246 9e796d 515d94 5c74a1 ad8b9a f6c296 95675c f40149 d28c65 5d2b1c f8f8f9 6d4c48 737382 7589e0 f59f80 bc253b 8d9564 aeecf8 f3e6cf f8c863 dab39a c8e3cd f5aaea adb1b4"
+  ],
+  [
+   353,
+   "fafafa fe462f fbc88e eef2ba f4d354 f7d1a5 fd8112 2c0502 f0f0f0 dd5043 756c5f e3c099 474236 f6f9d3 37291a e1dcc3 8e0f07 ae805b 600201 a44036 c8a984 7f533a 5c3113 57544e afaca0 9e927d 868481 bebdb5 eb8331 d3ae5f"
+  ]
+ ]
+}

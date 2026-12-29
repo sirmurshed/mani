@@ -1,0 +1,25 @@
+import {execFileSync as exec} from 'node:child_process';
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {fileURLToPath} from 'node:url';
+process.chdir(fileURLToPath(new URL('../',import.meta.url)));
+const ff=args=>exec('ffmpeg',['-v','error','-y',...args]);
+const reports=['','-clean'].map(suffix=>{
+ const file='output/Birthday-S03-dusk'+suffix+'.mp4';
+ const {streams}=JSON.parse(exec('ffprobe',['-v','error','-count_frames','-show_entries','stream=codec_type,codec_name,width,height,nb_read_frames,duration,r_frame_rate,sample_rate','-of','json',file]));
+ const [v,a]=streams;
+ assert.equal(+v.nb_read_frames,76);assert.equal(v.r_frame_rate,'12/1');
+ assert(Math.abs(+v.duration- +a.duration) < .001);assert.equal(a.codec_name,'aac');
+ assert.deepEqual([v.width,v.height],[720,1280]);
+ ff(['-xerror','-i',file,'-f','null','-']);
+ const audio=ff(['-i',file,'-map','0:a','-f','hash','-']).toString().trim();
+ return {file,streams,audio};
+});
+assert.equal(reports[0].audio,reports[1].audio);
+const original=ff(['-i','output/Birthday-S03.mp4','-map','0:a','-f','hash','-']).toString().trim();
+assert.equal(original,reports[0].audio);
+const dir='birthday-s03-dusk/qa/';
+fs.writeFileSync(dir+'check.json',JSON.stringify(reports,null,2)+'\n');
+ff(['-i',reports[0].file,'-vf','scale=70:124,tile=10x8:padding=1:color=0x303030','-frames:v','1','-q:v','1',dir+'all.jpg']);
+ff(['-i',reports[1].file,'-vf',"select='eq(n,39)+eq(n,48)+eq(n,54)+eq(n,60)+eq(n,69)',scale=288:512,tile=5x1:padding=4:color=0xfff8ec",'-frames:v','1','-q:v','1',dir+'design.jpg']);
+console.log(reports[0]);

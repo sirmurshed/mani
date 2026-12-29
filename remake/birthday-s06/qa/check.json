@@ -1,0 +1,48 @@
+[
+  {
+    "file": "output/Birthday-S06.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "12/1",
+        "duration": "6.666667",
+        "nb_read_frames": "80"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "duration": "6.666667",
+        "nb_read_frames": "313"
+      }
+    ],
+    "audio": "SHA256=7e6af74bf5c9b3602be3fc7148918d18a115b9a9dc68037f6505a2f4b5a5a501"
+  },
+  {
+    "file": "output/Birthday-S06-clean.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "12/1",
+        "duration": "6.666667",
+        "nb_read_frames": "80"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "duration": "6.666667",
+        "nb_read_frames": "313"
+      }
+    ],
+    "audio": "SHA256=7e6af74bf5c9b3602be3fc7148918d18a115b9a9dc68037f6505a2f4b5a5a501"
+  }
+]

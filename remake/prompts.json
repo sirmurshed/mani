@@ -1,0 +1,37 @@
+[
+  {
+    "file": "public/poses.png",
+    "mode": "ImageGen built-in",
+    "transparent_background": true,
+    "prompt": "Use case: style-transfer. Draw ONE production-ready 2D animation sprite sheet on true alpha, a SQUARE containing exactly NINE separate full-body drawings of the SAME cartoon adult wearing a dark charcoal green hoodie with hood UP, pastel periwinkle blue pants and small black shoes, peach oval face. Match the reference cartoons very closely, the same naive Iranian web cartoon ink doodle, tiny vertical black eyes, thin slightly irregular black contour, flat solid matte colors without shading. Keep the endearing very simple crude face. \nSTRICT 3 columns x 3 rows grid of 9 INVISIBLE equal square cells, one entire figure centered per cell. Each sprite fits within 84% of its cell with generous transparent gaps around it. Nothing cropped. No floor shadows, no scenery, no labels, no text, no lines between cells, no watermark.\nRow 1 walk cycle all facing RIGHT in perfect side profile like reference 2, big grin. Left cell heel strike legs in a wide stride swinging arms, middle cell passing pose trailing leg bent up behind and arms straight down, right cell opposite wide stride with front arm reaching forward.\nRow 2 left standing side view facing right reaching for a small yellow cup, middle bending back pouring the yellow coffee cup into wide open mouth, right front view proud beaming standing feet apart holding his hoodie drawstrings.\nRow 3 left front view shorts instead of trousers bare feet making a wide star jump at the beach, middle front view landing squat knees bent feet bare wet blue shorts like reference 3, right standing facing us barefoot in blue shorts arms high in a V laughing head tilted back.\nKeep the same proportions and size across all nine poses. Absolutely transparent everywhere between bodies.",
+    "references": [
+      "../analysis/refs/2.png",
+      "../analysis/refs/1.png",
+      "../analysis/refs/3.png"
+    ]
+  },
+  {
+    "file": "public/acting.png",
+    "mode": "ImageGen built-in",
+    "transparent_background": true,
+    "prompt": "Use case: style-transfer. Create a second SQUARE transparent 3 by 3 animation sprite sheet, exactly 9 separate isolated drawings of an Iranian internet cartoon character acting out a comedy. Closely match these reference frames. Naive very simple flat colors, loose thin black hand inked lines, tiny eyes, peach skin, very simple funny faces, dark green hoodie and periwinkle pants. No shading. Keep 3 equal columns and 3 equal rows. Each drawing sits entirely inside its invisible square cell, generous transparent space between, no overlaps. NO text, NO background scenery, NO extra props or shadows. \nTOP LEFT a waist-up smiling blond man front view both arms spread high outwards in a V wearing a coral red t-shirt as in image 1, no window. TOP MIDDLE full body blond man in red shirt and blue pants facing left bent at waist searching with both hands stretched to left, no closet. TOP RIGHT same standing front view struggling to pull a green hoodie down over his head, head partially inside hoodie.\nMIDDLE LEFT waist up ecstatic man green hoodie hood up both arms raised V like image 2. MIDDLE CENTER head thrown back laughing waist up both arms raised. MIDDLE RIGHT waist up sudden terror looking up white bulging eyes and hands curling like image 3.\nBOTTOM LEFT a single big heavy rounded sad seated monster made of gray stone with light gray tangled scribble lines and a small BLANK white rectangular sign on chest, long eyes and wiggly sad mouth as in image 4. Only the monster, NO human under him. BOTTOM CENTER same stone monster lifting the limp tiny green hoodie character above him like image 5, no furniture. BOTTOM RIGHT same grey monster seen from behind sitting with back to camera , no bed or human. \nPreserve all hands and feet within the cells. Transparent alpha background. No lettering anywhere.",
+    "references": [
+      "../analysis/refs/7.png",
+      "../analysis/refs/9.png",
+      "../analysis/refs/4.png",
+      "../analysis/refs/11.png",
+      "../analysis/refs/13.png"
+    ]
+  },
+  {
+    "file": "public/bed.png",
+    "mode": "ImageGen built-in",
+    "transparent_background": true,
+    "prompt": "Use case: style-transfer. Draw one SQUARE sheet of 3 cartoon animation sprites stacked in THREE HORIZONTAL ROWS, on transparent alpha. ONE complete wide horizontal figure in EACH row, with generous clear space between rows. Closely mimic the very simple slightly wobbly thick black outlines and solid flat colours, minimalist doodle style of these cartoon references. All three are the SAME slim adult figure with charcoal green hoodie hood up, periwinkle pants, bare feet, horizontally oriented head LEFT, feet RIGHT.\nTOP THIRD: very important, the man is lying flat face down exhausted on the bed staring at a small black smartphone lying flat on the ground just in front of his face, with one hand touching the phone. Head turned towards viewer, face horizontal oval, lit by phone screen to almost white with peach rim, two very tiny straight black dash eyes, tiny bent nose, deadpan. EXACT pose of first reference but with the whole body extending to right. Show whole phone, tiny hand, bent elbow and hood as in reference 1. Remove bed, walls and background completely.\nMIDDLE THIRD: funny elongated stretched-out horizontal figure FLYING headfirst to left at high speed, both arms trailing, panicked face mouth open, exactly like image 2 without any speed lines. \nBOTTOM THIRD: same man flattened lying face down arms spread wide, face looking at viewer mouth agape X eyes in shock, just as under the heavy stone in image 3. Draw him ONLY without the stone. No background, no text, NO words or logos, no ground shadows, no furniture, no border.",
+    "references": [
+      "../analysis/refs/5.png",
+      "../analysis/refs/12.png",
+      "../analysis/refs/11.png"
+    ]
+  }
+]

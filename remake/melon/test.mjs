@@ -1,0 +1,14 @@
+import {renderVideo} from '@revideo/renderer';
+import fs from 'node:fs';
+import {execFileSync as run} from 'node:child_process';
+const src=fs.readFileSync('leaf-cat/stage.js','utf8');
+const rig=src.slice(src.indexOf('const ink='),src.indexOf('export function parseCel'))+src.slice(src.indexOf('let fur;'),src.indexOf('function walkingCat'));
+if(!rig.includes('function catFace'))throw Error('Check cat-rig source');
+fs.writeFileSync('melon/cat-rig.js',rig+'\nexport function begin(ctx){c=ctx;c.lineJoin=c.lineCap="round"}\nexport {group,path,box,line,arm,solid,catFace,oval};\n');
+fs.copyFileSync('../motion/4926589/offer.json','melon/offer.json');
+const chrome=process.env.CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
+const out=await renderVideo({projectFile:'./melon/transfer.ts',settings:{outDir:'output',outFile:'Cat-offer.mp4',workers:1,logProgress:true,
+ puppeteer:fs.existsSync(chrome)?{executablePath:chrome,timeout:120000,args:['--disable-gpu'],ignoreDefaultArgs:['--single-process']}:{},viteBasePort:9328}});
+const frames=run('ffprobe',['-v','error','-select_streams','v:0','-show_entries','stream=nb_frames','-of','csv=p=0',out]).toString().trim();
+if(+frames!==33)throw Error('Expected 33 frames, got '+frames);
+run('ffmpeg',['-loglevel','error','-y','-i',out,'-i','output/Melon-476.mp4','-filter_complex','[0:v]scale=480:854,setsar=1,pad=484:854:0:0:color=0x262125[l];[1:v]trim=start_frame=50:end_frame=83,setpts=PTS-STARTPTS,scale=480:854,setsar=1[r];[l][r]hstack=inputs=2:shortest=1,setpts=2*PTS,fps=13,tpad=stop_mode=clone:stop=1[v]','-map','[v]','-an','-frames:v','66','-c:v','libx264','-crf','16','-pix_fmt','yuv420p','-movflags','+faststart','output/Cat-offer-compare.mp4']);

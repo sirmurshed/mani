@@ -1,0 +1,1336 @@
+{
+  "video": "ins/4449894_0.mp4",
+  "every": 0.25,
+  "track_format": "t cx cy spread cover",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "shot": 1,
+      "start": 0.0,
+      "end": 1.08,
+      "frames": {
+        "start": "frames/scene_01_start.jpg",
+        "mid": "frames/scene_01_mid.jpg",
+        "end": "frames/scene_01_end.jpg",
+        "layer": "frames/scene_01_layer.png"
+      },
+      "measure": {
+        "ground": "#a49ab3",
+        "glow": {
+          "colour": "#655e6b",
+          "centre": [
+            0.39,
+            0.41
+          ],
+          "radius": 0.373
+        },
+        "cover": 0.2072,
+        "colours": [
+          {
+            "hex": "#5a4e45",
+            "share": 0.36
+          },
+          {
+            "hex": "#0d0808",
+            "share": 0.32
+          },
+          {
+            "hex": "#f2b46c",
+            "share": 0.32
+          }
+        ],
+        "box": [
+          0.015,
+          0.2,
+          0.879,
+          0.782
+        ],
+        "centre": [
+          0.425,
+          0.48
+        ],
+        "pieces": 34,
+        "piece_area": 1.2e-05
+      },
+      "points": "frames/points/scene_01.json",
+      "track": [
+        [
+          0.0,
+          0.407,
+          0.48,
+          0.211,
+          0.1887
+        ],
+        [
+          0.25,
+          0.434,
+          0.481,
+          0.283,
+          0.2093
+        ],
+        [
+          0.5,
+          0.425,
+          0.481,
+          0.279,
+          0.2111
+        ],
+        [
+          0.75,
+          0.425,
+          0.481,
+          0.279,
+          0.2112
+        ]
+      ],
+      "motion": {
+        "zoom": 0.0,
+        "rotate": 0.001,
+        "pan": [
+          0.0,
+          0.0
+        ],
+        "drift": 0.0
+      },
+      "enter": "cut"
+    },
+    {
+      "id": "scene_02",
+      "shot": 2,
+      "start": 1.08,
+      "end": 2.25,
+      "frames": {
+        "start": "frames/scene_02_start.jpg",
+        "mid": "frames/scene_02_mid.jpg",
+        "end": "frames/scene_02_end.jpg",
+        "layer": "frames/scene_02_layer.png"
+      },
+      "measure": {
+        "ground": "#969194",
+        "glow": {
+          "colour": "#3f3c44",
+          "centre": [
+            0.462,
+            0.387
+          ],
+          "radius": 0.495
+        },
+        "cover": 0.341,
+        "colours": [
+          {
+            "hex": "#434047",
+            "share": 0.46
+          },
+          {
+            "hex": "#f3c28e",
+            "share": 0.31
+          },
+          {
+            "hex": "#0a0709",
+            "share": 0.23
+          }
+        ],
+        "box": [
+          0.033,
+          0.107,
+          0.979,
+          0.96
+        ],
+        "centre": [
+          0.551,
+          0.432
+        ],
+        "pieces": 107,
+        "piece_area": 5e-06
+      },
+      "points": "frames/points/scene_02.json",
+      "track": [
+        [
+          1.33,
+          0.549,
+          0.428,
+          0.266,
+          0.3625
+        ],
+        [
+          1.58,
+          0.548,
+          0.428,
+          0.266,
+          0.3609
+        ],
+        [
+          1.83,
+          0.548,
+          0.431,
+          0.266,
+          0.3631
+        ],
+        [
+          2.08,
+          0.547,
+          0.432,
+          0.265,
+          0.3652
+        ]
+      ],
+      "motion": {
+        "zoom": 0.0031,
+        "rotate": 0.263,
+        "pan": [
+          -0.0022,
+          0.001
+        ],
+        "drift": 0.0018
+      },
+      "enter": "cut"
+    },
+    {
+      "id": "scene_03",
+      "shot": 3,
+      "start": 2.25,
+      "end": 4.25,
+      "frames": {
+        "start": "frames/scene_03_start.jpg",
+        "mid": "frames/scene_03_mid.jpg",
+        "end": "frames/scene_03_end.jpg",
+        "layer": "frames/scene_03_layer.png"
+      },
+      "measure": {
+        "ground": "#d6cd94",
+        "glow": {
+          "colour": "#554034",
+          "centre": [
+            0.13,
+            0.502
+          ],
+          "radius": 0.246
+        },
+        "cover": 0.2063,
+        "colours": [
+          {
+            "hex": "#251e19",
+            "share": 0.38
+          },
+          {
+            "hex": "#805f50",
+            "share": 0.36
+          },
+          {
+            "hex": "#d5e2c8",
+            "share": 0.25
+          }
+        ],
+        "box": [
+          0.062,
+          0.26,
+          0.892,
+          0.817
+        ],
+        "centre": [
+          0.436,
+          0.515
+        ],
+        "pieces": 26,
+        "piece_area": 4.2e-05
+      },
+      "points": "frames/points/scene_03.json",
+      "track": [
+        [
+          2.25,
+          0.274,
+          0.507,
+          0.155,
+          0.0759
+        ],
+        [
+          2.5,
+          0.289,
+          0.497,
+          0.158,
+          0.0822
+        ],
+        [
+          2.75,
+          0.41,
+          0.523,
+          0.245,
+          0.1638
+        ],
+        [
+          3.0,
+          0.389,
+          0.547,
+          0.251,
+          0.1448
+        ],
+        [
+          3.25,
+          0.433,
+          0.522,
+          0.238,
+          0.1956
+        ],
+        [
+          3.5,
+          0.422,
+          0.535,
+          0.242,
+          0.1824
+        ],
+        [
+          3.75,
+          0.416,
+          0.538,
+          0.242,
+          0.179
+        ],
+        [
+          4.0,
+          0.407,
+          0.517,
+          0.249,
+          0.1628
+        ]
+      ],
+      "motion": {
+        "zoom": 0.0002,
+        "rotate": -0.012,
+        "pan": [
+          -0.0001,
+          -0.0001
+        ],
+        "drift": 0.0002
+      },
+      "enter": "cut"
+    },
+    {
+      "id": "scene_04",
+      "shot": 4,
+      "start": 4.25,
+      "end": 6.67,
+      "frames": {
+        "start": "frames/scene_04_start.jpg",
+        "mid": "frames/scene_04_mid.jpg",
+        "end": "frames/scene_04_end.jpg",
+        "layer": "frames/scene_04_layer.png"
+      },
+      "measure": {
+        "ground": "#b7997f",
+        "glow": {
+          "colour": "#776d65",
+          "centre": [
+            0.494,
+            0.272
+          ],
+          "radius": 0.538
+        },
+        "cover": 0.0958,
+        "colours": [
+          {
+            "hex": "#515448",
+            "share": 0.52
+          },
+          {
+            "hex": "#110c0a",
+            "share": 0.35
+          },
+          {
+            "hex": "#eee1ca",
+            "share": 0.13
+          }
+        ],
+        "box": [
+          0.1,
+          0.254,
+          0.925,
+          0.834
+        ],
+        "centre": [
+          0.451,
+          0.558
+        ],
+        "pieces": 9,
+        "piece_area": 5e-06
+      },
+      "points": "frames/points/scene_04.json",
+      "track": [
+        [
+          4.25,
+          0.597,
+          0.595,
+          0.196,
+          0.0536
+        ],
+        [
+          4.5,
+          0.52,
+          0.582,
+          0.204,
+          0.0759
+        ],
+        [
+          4.75,
+          0.511,
+          0.583,
+          0.211,
+          0.0767
+        ],
+        [
+          5.0,
+          0.453,
+          0.558,
+          0.222,
+          0.0977
+        ],
+        [
+          5.25,
+          0.453,
+          0.558,
+          0.223,
+          0.0975
+        ],
+        [
+          5.5,
+          0.453,
+          0.558,
+          0.223,
+          0.0974
+        ],
+        [
+          5.75,
+          0.451,
+          0.553,
+          0.225,
+          0.0957
+        ],
+        [
+          6.0,
+          0.45,
+          0.552,
+          0.225,
+          0.0961
+        ],
+        [
+          6.25,
+          0.45,
+          0.553,
+          0.225,
+          0.0958
+        ],
+        [
+          6.5,
+          0.678,
+          0.567,
+          0.207,
+          0.0581
+        ]
+      ],
+      "motion": {
+        "zoom": -0.0001,
+        "rotate": -0.042,
+        "pan": [
+          0.0003,
+          0.0
+        ],
+        "drift": 0.0002
+      },
+      "enter": "cut"
+    },
+    {
+      "id": "scene_05",
+      "shot": 5,
+      "start": 6.67,
+      "end": 7.67,
+      "frames": {
+        "start": "frames/scene_05_start.jpg",
+        "mid": "frames/scene_05_mid.jpg",
+        "end": "frames/scene_05_end.jpg",
+        "layer": "frames/scene_05_layer.png"
+      },
+      "measure": {
+        "ground": "#ccaa9e",
+        "glow": {
+          "colour": "#a67055",
+          "centre": [
+            0.416,
+            0.462
+          ],
+          "radius": 0.236
+        },
+        "cover": 0.0947,
+        "colours": [
+          {
+            "hex": "#865b4c",
+            "share": 0.47
+          },
+          {
+            "hex": "#130a08",
+            "share": 0.28
+          },
+          {
+            "hex": "#46433d",
+            "share": 0.25
+          }
+        ],
+        "box": [
+          0.127,
+          0.135,
+          0.969,
+          0.834
+        ],
+        "centre": [
+          0.422,
+          0.464
+        ],
+        "pieces": 22,
+        "piece_area": 0.001203
+      },
+      "points": "frames/points/scene_05.json",
+      "track": [
+        [
+          6.67,
+          0.454,
+          0.46,
+          0.168,
+          0.0685
+        ],
+        [
+          6.92,
+          0.437,
+          0.456,
+          0.16,
+          0.0899
+        ],
+        [
+          7.17,
+          0.419,
+          0.454,
+          0.175,
+          0.0957
+        ],
+        [
+          7.42,
+          0.387,
+          0.453,
+          0.196,
+          0.0896
+        ]
+      ],
+      "motion": {
+        "zoom": 0.0002,
+        "rotate": 0.02,
+        "pan": [
+          -0.0002,
+          0.0
+        ],
+        "drift": 0.0004
+      },
+      "enter": "cut"
+    },
+    {
+      "id": "scene_06",
+      "shot": 6,
+      "start": 7.67,
+      "end": 8.67,
+      "frames": {
+        "start": "frames/scene_06_start.jpg",
+        "mid": "frames/scene_06_mid.jpg",
+        "end": "frames/scene_06_end.jpg",
+        "layer": "frames/scene_06_layer.png"
+      },
+      "measure": {
+        "ground": "#f1ad6a",
+        "glow": {
+          "colour": "#465048",
+          "centre": [
+            0.515,
+            0.674
+          ],
+          "radius": 0.322
+        },
+        "cover": 0.1572,
+        "colours": [
+          {
+            "hex": "#4f5955",
+            "share": 0.59
+          },
+          {
+            "hex": "#1c1814",
+            "share": 0.29
+          },
+          {
+            "hex": "#f3e00d",
+            "share": 0.12
+          }
+        ],
+        "box": [
+          0.146,
+          0.125,
+          0.858,
+          0.973
+        ],
+        "centre": [
+          0.483,
+          0.556
+        ],
+        "pieces": 30,
+        "piece_area": 0.000132
+      },
+      "points": "frames/points/scene_06.json",
+      "track": [
+        [
+          7.67,
+          0.501,
+          0.632,
+          0.233,
+          0.1437
+        ],
+        [
+          7.92,
+          0.497,
+          0.595,
+          0.209,
+          0.1533
+        ],
+        [
+          8.17,
+          0.501,
+          0.608,
+          0.215,
+          0.1539
+        ],
+        [
+          8.42,
+          0.504,
+          0.591,
+          0.229,
+          0.1453
+        ]
+      ],
+      "motion": {
+        "zoom": -0.0437,
+        "rotate": 0.25,
+        "pan": [
+          0.002,
+          0.0101
+        ],
+        "drift": 0.0036
+      },
+      "enter": "cut"
+    },
+    {
+      "id": "scene_07",
+      "shot": 8,
+      "start": 10.58,
+      "end": 12.0,
+      "frames": {
+        "start": "frames/scene_07_start.jpg",
+        "mid": "frames/scene_07_mid.jpg",
+        "end": "frames/scene_07_end.jpg",
+        "layer": "frames/scene_07_layer.png"
+      },
+      "measure": {
+        "ground": "#daf6f9",
+        "glow": {
+          "colour": "#424c44",
+          "centre": [
+            0.524,
+            0.731
+          ],
+          "radius": 0.382
+        },
+        "cover": 0.1792,
+        "colours": [
+          {
+            "hex": "#48534c",
+            "share": 0.56
+          },
+          {
+            "hex": "#161816",
+            "share": 0.36
+          },
+          {
+            "hex": "#989bb3",
+            "share": 0.08
+          }
+        ],
+        "box": [
+          0.094,
+          0.117,
+          0.927,
+          0.966
+        ],
+        "centre": [
+          0.526,
+          0.598
+        ],
+        "pieces": 59,
+        "piece_area": 0.00041
+      },
+      "points": "frames/points/scene_07.json",
+      "track": [
+        [
+          10.83,
+          0.516,
+          0.644,
+          0.243,
+          0.1546
+        ],
+        [
+          11.08,
+          0.501,
+          0.617,
+          0.238,
+          0.1741
+        ],
+        [
+          11.33,
+          0.526,
+          0.599,
+          0.239,
+          0.1792
+        ],
+        [
+          11.58,
+          0.511,
+          0.595,
+          0.243,
+          0.1827
+        ],
+        [
+          11.83,
+          0.524,
+          0.589,
+          0.24,
+          0.1819
+        ]
+      ],
+      "motion": {
+        "zoom": -0.0544,
+        "rotate": 0.465,
+        "pan": [
+          0.0041,
+          0.0107
+        ],
+        "drift": 0.0049
+      },
+      "enter": "cut"
+    },
+    {
+      "id": "scene_08",
+      "shot": 9,
+      "start": 12.0,
+      "end": 12.42,
+      "frames": {
+        "start": "frames/scene_08_start.jpg",
+        "mid": "frames/scene_08_mid.jpg",
+        "end": "frames/scene_08_end.jpg",
+        "layer": "frames/scene_08_layer.png"
+      },
+      "measure": {
+        "ground": "#daf6f9",
+        "glow": {
+          "colour": "#47534b",
+          "centre": [
+            0.53,
+            0.688
+          ],
+          "radius": 0.431
+        },
+        "cover": 0.1823,
+        "colours": [
+          {
+            "hex": "#47534b",
+            "share": 0.53
+          },
+          {
+            "hex": "#8a8a92",
+            "share": 0.28
+          },
+          {
+            "hex": "#110f0e",
+            "share": 0.19
+          }
+        ],
+        "box": [
+          0.117,
+          0.009,
+          0.91,
+          0.967
+        ],
+        "centre": [
+          0.533,
+          0.516
+        ],
+        "pieces": 87,
+        "piece_area": 5.1e-05
+      },
+      "points": "frames/points/scene_08.json",
+      "track": [
+        [
+          12.0,
+          0.542,
+          0.611,
+          0.252,
+          0.1793
+        ],
+        [
+          12.25,
+          0.533,
+          0.515,
+          0.259,
+          0.1813
+        ]
+      ],
+      "motion": {},
+      "enter": "cut"
+    },
+    {
+      "id": "scene_09",
+      "shot": 10,
+      "start": 12.42,
+      "end": 12.58,
+      "frames": {
+        "start": "frames/scene_09_start.jpg",
+        "mid": "frames/scene_09_mid.jpg",
+        "end": "frames/scene_09_end.jpg",
+        "layer": "frames/scene_09_layer.png"
+      },
+      "measure": {
+        "ground": "#daf6f9",
+        "glow": {
+          "colour": "#465249",
+          "centre": [
+            0.507,
+            0.552
+          ],
+          "radius": 0.601
+        },
+        "cover": 0.1899,
+        "colours": [
+          {
+            "hex": "#47524a",
+            "share": 0.44
+          },
+          {
+            "hex": "#7c8284",
+            "share": 0.38
+          },
+          {
+            "hex": "#0f0d0b",
+            "share": 0.18
+          }
+        ],
+        "box": [
+          0.102,
+          0.027,
+          0.885,
+          0.973
+        ],
+        "centre": [
+          0.507,
+          0.585
+        ],
+        "pieces": 108,
+        "piece_area": 5e-06
+      },
+      "points": "frames/points/scene_09.json",
+      "track": [
+        [
+          12.42,
+          0.507,
+          0.589,
+          0.288,
+          0.1888
+        ]
+      ],
+      "motion": {},
+      "enter": "cut"
+    },
+    {
+      "id": "scene_10",
+      "shot": 11,
+      "start": 12.58,
+      "end": 12.67,
+      "frames": {
+        "start": "frames/scene_10_start.jpg",
+        "mid": "frames/scene_10_mid.jpg",
+        "end": "frames/scene_10_end.jpg",
+        "layer": "frames/scene_10_layer.png"
+      },
+      "measure": {
+        "ground": "#f3cebe",
+        "glow": {
+          "colour": "#84807c",
+          "centre": [
+            0.444,
+            0.484
+          ],
+          "radius": 0.267
+        },
+        "cover": 0.0808,
+        "colours": [
+          {
+            "hex": "#7d8284",
+            "share": 0.45
+          },
+          {
+            "hex": "#0c0a0a",
+            "share": 0.28
+          },
+          {
+            "hex": "#454b46",
+            "share": 0.27
+          }
+        ],
+        "box": [
+          0.138,
+          0.13,
+          0.871,
+          0.835
+        ],
+        "centre": [
+          0.466,
+          0.482
+        ],
+        "pieces": 73,
+        "piece_area": 7e-06
+      },
+      "points": "frames/points/scene_10.json",
+      "track": [],
+      "motion": {},
+      "enter": "cut"
+    },
+    {
+      "id": "scene_11",
+      "shot": 13,
+      "start": 13.75,
+      "end": 14.25,
+      "frames": {
+        "start": "frames/scene_11_start.jpg",
+        "mid": "frames/scene_11_mid.jpg",
+        "end": "frames/scene_11_end.jpg",
+        "layer": "frames/scene_11_layer.png"
+      },
+      "measure": {
+        "ground": "#c3fef2",
+        "glow": {
+          "colour": "#88aaa5",
+          "centre": [
+            0.5,
+            0.493
+          ],
+          "radius": 0.175
+        },
+        "cover": 0.0455,
+        "colours": [
+          {
+            "hex": "#0d0e0e",
+            "share": 0.41
+          },
+          {
+            "hex": "#47524d",
+            "share": 0.37
+          },
+          {
+            "hex": "#a09daf",
+            "share": 0.22
+          }
+        ],
+        "box": [
+          0.173,
+          0.295,
+          0.858,
+          0.839
+        ],
+        "centre": [
+          0.507,
+          0.531
+        ],
+        "pieces": 17,
+        "piece_area": 0.000525
+      },
+      "points": "frames/points/scene_11.json",
+      "track": [
+        [
+          13.75,
+          0.511,
+          0.531,
+          0.174,
+          0.0456
+        ],
+        [
+          14.0,
+          0.507,
+          0.532,
+          0.175,
+          0.0443
+        ]
+      ],
+      "motion": {
+        "zoom": -0.0013,
+        "rotate": 0.079,
+        "pan": [
+          0.0,
+          0.0004
+        ],
+        "drift": 0.0006
+      },
+      "enter": "cut"
+    },
+    {
+      "id": "scene_12",
+      "shot": 14,
+      "start": 14.25,
+      "end": 14.75,
+      "frames": {
+        "start": "frames/scene_12_start.jpg",
+        "mid": "frames/scene_12_mid.jpg",
+        "end": "frames/scene_12_end.jpg",
+        "layer": "frames/scene_12_layer.png"
+      },
+      "measure": {
+        "ground": "#a7e4ba",
+        "glow": {
+          "colour": "#7b8e83",
+          "centre": [
+            0.337,
+            0.491
+          ],
+          "radius": 0.357
+        },
+        "cover": 0.1526,
+        "colours": [
+          {
+            "hex": "#71574a",
+            "share": 0.39
+          },
+          {
+            "hex": "#7e8281",
+            "share": 0.31
+          },
+          {
+            "hex": "#0f110d",
+            "share": 0.3
+          }
+        ],
+        "box": [
+          0.077,
+          0.234,
+          0.883,
+          0.824
+        ],
+        "centre": [
+          0.425,
+          0.556
+        ],
+        "pieces": 77,
+        "piece_area": 5e-06
+      },
+      "points": "frames/points/scene_12.json",
+      "track": [
+        [
+          14.25,
+          0.431,
+          0.56,
+          0.242,
+          0.1573
+        ],
+        [
+          14.5,
+          0.437,
+          0.561,
+          0.244,
+          0.1518
+        ]
+      ],
+      "motion": {
+        "zoom": -0.0002,
+        "rotate": -0.009,
+        "pan": [
+          -0.0001,
+          0.0002
+        ],
+        "drift": 0.0004
+      },
+      "enter": "cut"
+    },
+    {
+      "id": "scene_13",
+      "shot": 15,
+      "start": 14.75,
+      "end": 15.17,
+      "frames": {
+        "start": "frames/scene_13_start.jpg",
+        "mid": "frames/scene_13_mid.jpg",
+        "end": "frames/scene_13_end.jpg",
+        "layer": "frames/scene_13_layer.png"
+      },
+      "measure": {
+        "ground": "#a7e4ba",
+        "glow": {
+          "colour": "#8e8880",
+          "centre": [
+            0.428,
+            0.602
+          ],
+          "radius": 0.313
+        },
+        "cover": 0.1443,
+        "colours": [
+          {
+            "hex": "#70574a",
+            "share": 0.45
+          },
+          {
+            "hex": "#7f8381",
+            "share": 0.29
+          },
+          {
+            "hex": "#0f100c",
+            "share": 0.27
+          }
+        ],
+        "box": [
+          0.09,
+          0.233,
+          0.885,
+          0.825
+        ],
+        "centre": [
+          0.481,
+          0.592
+        ],
+        "pieces": 67,
+        "piece_area": 5e-06
+      },
+      "points": "frames/points/scene_13.json",
+      "track": [
+        [
+          14.75,
+          0.467,
+          0.604,
+          0.234,
+          0.139
+        ],
+        [
+          15.0,
+          0.487,
+          0.596,
+          0.221,
+          0.1422
+        ]
+      ],
+      "motion": {
+        "zoom": 0.0,
+        "rotate": 0.01,
+        "pan": [
+          -0.0002,
+          -0.0001
+        ],
+        "drift": 0.0003
+      },
+      "enter": "cut"
+    },
+    {
+      "id": "scene_14",
+      "shot": 16,
+      "start": 15.17,
+      "end": 16.58,
+      "frames": {
+        "start": "frames/scene_14_start.jpg",
+        "mid": "frames/scene_14_mid.jpg",
+        "end": "frames/scene_14_end.jpg",
+        "layer": "frames/scene_14_layer.png"
+      },
+      "measure": {
+        "ground": "#6377ac",
+        "glow": {
+          "colour": "#3f4457",
+          "centre": [
+            0.521,
+            0.691
+          ],
+          "radius": 0.546
+        },
+        "cover": 0.0967,
+        "colours": [
+          {
+            "hex": "#3c2f2d",
+            "share": 0.61
+          },
+          {
+            "hex": "#08070b",
+            "share": 0.36
+          }
+        ],
+        "box": [
+          0.081,
+          0.223,
+          0.91,
+          0.834
+        ],
+        "centre": [
+          0.487,
+          0.641
+        ],
+        "pieces": 21,
+        "piece_area": 2e-06
+      },
+      "points": "frames/points/scene_14.json",
+      "track": [
+        [
+          15.17,
+          0.488,
+          0.641,
+          0.248,
+          0.1025
+        ],
+        [
+          15.42,
+          0.489,
+          0.637,
+          0.257,
+          0.0949
+        ],
+        [
+          15.67,
+          0.489,
+          0.637,
+          0.257,
+          0.0951
+        ],
+        [
+          15.92,
+          0.489,
+          0.636,
+          0.257,
+          0.095
+        ],
+        [
+          16.17,
+          0.49,
+          0.636,
+          0.257,
+          0.0949
+        ],
+        [
+          16.42,
+          0.49,
+          0.636,
+          0.257,
+          0.0949
+        ]
+      ],
+      "motion": {
+        "zoom": -0.0003,
+        "rotate": -0.001,
+        "pan": [
+          0.0,
+          0.0001
+        ],
+        "drift": 0.0
+      },
+      "enter": "cut"
+    },
+    {
+      "id": "scene_15",
+      "shot": 18,
+      "start": 22.17,
+      "end": 23.5,
+      "frames": {
+        "start": "frames/scene_15_start.jpg",
+        "mid": "frames/scene_15_mid.jpg",
+        "end": "frames/scene_15_end.jpg",
+        "layer": "frames/scene_15_layer.png"
+      },
+      "measure": {
+        "ground": "#fafafa",
+        "glow": {
+          "colour": "#989389",
+          "centre": [
+            0.482,
+            0.45
+          ],
+          "radius": 0.271
+        },
+        "cover": 0.0685,
+        "colours": [
+          {
+            "hex": "#0c0604",
+            "share": 0.5
+          },
+          {
+            "hex": "#eb3b31",
+            "share": 0.41
+          },
+          {
+            "hex": "#705245",
+            "share": 0.09
+          }
+        ],
+        "box": [
+          0.296,
+          0.271,
+          0.675,
+          0.647
+        ],
+        "centre": [
+          0.485,
+          0.438
+        ],
+        "pieces": 14,
+        "piece_area": 0.000336
+      },
+      "points": "frames/points/scene_15.json",
+      "track": [
+        [
+          22.17,
+          0.486,
+          0.367,
+          0.111,
+          0.0564
+        ],
+        [
+          22.42,
+          0.488,
+          0.421,
+          0.113,
+          0.0681
+        ],
+        [
+          22.67,
+          0.482,
+          0.429,
+          0.117,
+          0.0713
+        ],
+        [
+          22.92,
+          0.485,
+          0.438,
+          0.117,
+          0.0687
+        ],
+        [
+          23.17,
+          0.483,
+          0.45,
+          0.116,
+          0.0715
+        ]
+      ],
+      "motion": {
+        "zoom": 0.0047,
+        "rotate": -0.979,
+        "pan": [
+          -0.0029,
+          -0.0006
+        ],
+        "drift": 0.0038
+      },
+      "enter": "cut"
+    }
+  ]
+}

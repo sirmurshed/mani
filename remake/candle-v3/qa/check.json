@@ -1,0 +1,48 @@
+[
+  {
+    "file": "output/Mani-Candle-v3.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "12/1",
+        "duration": "12.166667",
+        "nb_read_frames": "146"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "duration": "12.166667",
+        "nb_read_frames": "571"
+      }
+    ],
+    "audio": "SHA256=8c53466e70c79bf271a050b1487e2aae464656b91be600e49ece1756f3fce665"
+  },
+  {
+    "file": "output/Mani-Candle-v3-clean.mp4",
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "12/1",
+        "duration": "12.166667",
+        "nb_read_frames": "146"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "duration": "12.166667",
+        "nb_read_frames": "571"
+      }
+    ],
+    "audio": "SHA256=8c53466e70c79bf271a050b1487e2aae464656b91be600e49ece1756f3fce665"
+  }
+]

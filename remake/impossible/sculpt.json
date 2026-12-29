@@ -1,0 +1,319 @@
+{
+ "id": "sculpt",
+ "fps": 12,
+ "ref": "4955914",
+ "span": [
+  112,
+  136
+ ],
+ "origin": [
+  394.5,
+  226.7
+ ],
+ "unit": 720,
+ "turns": [
+  121,
+  123,
+  125,
+  127
+ ],
+ "poses": [
+  {
+   "f": 112,
+   "face": null,
+   "tool": null,
+   "visibility": "offstage",
+   "pose": "empty"
+  },
+  {
+   "f": 113,
+   "face": [
+    0.300694,
+    0.303889
+   ],
+   "tool": null,
+   "visibility": "offstage",
+   "pose": "enter"
+  },
+  {
+   "f": 114,
+   "face": [
+    0.0,
+    0.0
+   ],
+   "tool": [
+    -0.031944,
+    -0.181944
+   ],
+   "visibility": "visible",
+   "pose": "raise"
+  },
+  {
+   "f": 115,
+   "face": [
+    0.000278,
+    0.020972
+   ],
+   "tool": [
+    -0.034583,
+    -0.160694
+   ],
+   "visibility": "visible",
+   "pose": "raise"
+  },
+  {
+   "f": 116,
+   "face": [
+    -0.001667,
+    0.018472
+   ],
+   "tool": [
+    -0.034583,
+    -0.160694
+   ],
+   "visibility": "visible",
+   "pose": "raise"
+  },
+  {
+   "f": 117,
+   "face": [
+    0.000556,
+    0.020972
+   ],
+   "tool": [
+    -0.034583,
+    -0.160694
+   ],
+   "visibility": "visible",
+   "pose": "raise"
+  },
+  {
+   "f": 118,
+   "face": [
+    0.0,
+    0.020139
+   ],
+   "tool": [
+    -0.034583,
+    -0.160694
+   ],
+   "visibility": "visible",
+   "pose": "raise"
+  },
+  {
+   "f": 119,
+   "face": [
+    0.000417,
+    0.020833
+   ],
+   "tool": [
+    -0.034583,
+    -0.160694
+   ],
+   "visibility": "visible",
+   "pose": "raise"
+  },
+  {
+   "f": 120,
+   "face": [
+    0.012917,
+    0.008194
+   ],
+   "tool": [
+    -0.020833,
+    -0.170278
+   ],
+   "visibility": "visible",
+   "pose": "raise"
+  },
+  {
+   "f": 121,
+   "face": [
+    -0.00625,
+    0.029861
+   ],
+   "tool": [
+    -0.126944,
+    0.134583
+   ],
+   "visibility": "visible",
+   "pose": "hit"
+  },
+  {
+   "f": 122,
+   "face": [
+    -0.005417,
+    0.023472
+   ],
+   "tool": [
+    -0.030278,
+    -0.160139
+   ],
+   "visibility": "visible",
+   "pose": "raise"
+  },
+  {
+   "f": 123,
+   "face": [
+    -0.00625,
+    0.03
+   ],
+   "tool": [
+    -0.129306,
+    0.119861
+   ],
+   "visibility": "partial",
+   "pose": "hit"
+  },
+  {
+   "f": 124,
+   "face": [
+    -0.006389,
+    0.022639
+   ],
+   "tool": [
+    -0.030278,
+    -0.160139
+   ],
+   "visibility": "visible",
+   "pose": "raise"
+  },
+  {
+   "f": 125,
+   "face": [
+    -0.00625,
+    0.029722
+   ],
+   "tool": null,
+   "visibility": "occluded",
+   "pose": "hit"
+  },
+  {
+   "f": 126,
+   "face": [
+    -0.007222,
+    0.021528
+   ],
+   "tool": [
+    -0.030278,
+    -0.160139
+   ],
+   "visibility": "visible",
+   "pose": "raise"
+  },
+  {
+   "f": 127,
+   "face": [
+    -0.009306,
+    0.036944
+   ],
+   "tool": null,
+   "visibility": "occluded",
+   "pose": "hit"
+  },
+  {
+   "f": 128,
+   "face": [
+    0.16,
+    0.047778
+   ],
+   "tool": [
+    0.312917,
+    -0.021667
+   ],
+   "visibility": "visible",
+   "pose": "jump"
+  },
+  {
+   "f": 129,
+   "face": [
+    0.16,
+    0.047778
+   ],
+   "tool": [
+    0.312917,
+    -0.021667
+   ],
+   "visibility": "visible",
+   "pose": "jump"
+  },
+  {
+   "f": 130,
+   "face": [
+    0.205972,
+    0.385694
+   ],
+   "tool": [
+    0.335278,
+    0.271667
+   ],
+   "visibility": "visible",
+   "pose": "land"
+  },
+  {
+   "f": 131,
+   "face": [
+    0.206528,
+    0.345278
+   ],
+   "tool": [
+    0.335278,
+    0.231528
+   ],
+   "visibility": "visible",
+   "pose": "stand"
+  },
+  {
+   "f": 132,
+   "face": [
+    0.206528,
+    0.346944
+   ],
+   "tool": [
+    0.335278,
+    0.231528
+   ],
+   "visibility": "visible",
+   "pose": "stand"
+  },
+  {
+   "f": 133,
+   "face": [
+    0.206389,
+    0.347917
+   ],
+   "tool": [
+    0.335278,
+    0.231528
+   ],
+   "visibility": "visible",
+   "pose": "stand"
+  },
+  {
+   "f": 134,
+   "face": [
+    0.20625,
+    0.348056
+   ],
+   "tool": [
+    0.335278,
+    0.231528
+   ],
+   "visibility": "visible",
+   "pose": "stand"
+  },
+  {
+   "f": 135,
+   "face": [
+    0.20625,
+    0.348056
+   ],
+   "tool": [
+    0.335278,
+    0.231528
+   ],
+   "visibility": "visible",
+   "pose": "stand"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "fps": 12,
+ "total": 345,
+ "shots": [
+  [
+   0,
+   "rain"
+  ],
+  [
+   2,
+   "flash"
+  ],
+  [
+   7,
+   "point"
+  ],
+  [
+   16,
+   "wardrobe1"
+  ],
+  [
+   23,
+   "raincoat"
+  ],
+  [
+   34,
+   "umbrella"
+  ],
+  [
+   41,
+   "sunny-wide"
+  ],
+  [
+   54,
+   "sunny"
+  ],
+  [
+   73,
+   "return1"
+  ],
+  [
+   78,
+   "wardrobe2"
+  ],
+  [
+   86,
+   "summer"
+  ],
+  [
+   98,
+   "snow"
+  ],
+  [
+   103,
+   "snow-wide"
+  ],
+  [
+   115,
+   "shrug"
+  ],
+  [
+   161,
+   "return2"
+  ],
+  [
+   164,
+   "wardrobe3"
+  ],
+  [
+   173,
+   "coat"
+  ],
+  [
+   182,
+   "desert"
+  ],
+  [
+   199,
+   "steam"
+  ],
+  [
+   211,
+   "test"
+  ],
+  [
+   242,
+   "withdraw"
+  ],
+  [
+   252,
+   "idea"
+  ],
+  [
+   260,
+   "return3"
+  ],
+  [
+   266,
+   "decoy"
+  ],
+  [
+   275,
+   "side"
+  ],
+  [
+   278,
+   "jump"
+  ],
+  [
+   281,
+   "roll"
+  ],
+  [
+   283,
+   "walk"
+  ],
+  [
+   293,
+   "gust"
+  ],
+  [
+   301,
+   "cloud"
+  ],
+  [
+   304,
+   "flash2"
+  ],
+  [
+   313,
+   "flood"
+  ],
+  [
+   329,
+   "end"
+  ]
+ ],
+ "palette": [
+  [
+   0,
+   "61999e 324f52 4381b8 8acbf8 f9fafb 98c8ec 5383b1 e7f7fb 79a4d2 81959d acdcfa 49565f a8bed8 cdeefc 587993 273137 bfd5e5 f3b427 fdf48c fcd535 cf7d1b 633507 facc4e 945f08 717570 eb9d0c faed50 fbfdce"
+  ],
+  [
+   7,
+   "61999e f8d24e 4481b8 f89e73 375458 77a8d8 fafbfc 5c8fc0 864e3f 132a32 5d8187 303c3f 899ca2 f2c938 517377 57320b 556063 eba789 f0d585 f3ab1a ce8319 e7e9da c6a179 8e5c08 fdf68a 998570 2f628e b37a50"
+  ],
+  [
+   16,
+   "61999e bf7d48 4481b8 8c94f5 f2cb4e 769ca1 f09c72 ac774e df695c b18568 66462e 668c90 4f5f64 7cf389 364f55 5d7275 805c44 f6be40 2a0a02 7aa2d6 754623 1b2d36 4b240a 8ff66d 6195cc 528abf 34271e 433830 e1b794 5c62b6 f2f0ee"
+  ],
+  [
+   34,
+   "f7dc95 e3d9ae f9edbd caa17e 7e6c5f 574d44 f34f46 373331 8e97f1 e9e0bd 312c24 f13c30 f8eed3 503623 eb9f7c 33240b 938977 c3baa0 a9a08a f5cd30 85f093 be574f 735b34 555583 87302a 59835d 8182b1"
+  ],
+  [
+   41,
+   "f9edbc f8dd9c e2d8a9 caa17e cba98b f7cd01 80aa5e 45423c f8efcd 8aae70 423b28 5f5650 817468 e94e47 aea189 8d7854 eed593 988d74 fef7e2 2f2519 655f5b cbc2a7 2c1606 757157 726445 949aec 8889b1 714b18"
+  ],
+  [
+   54,
+   "f7dc95 e3d9ae f8edbd caa17e 574d44 7e6c5f 383636 f34f45 8e96f0 8a7b53 f13c30 e7dec0 322712 eb9d7c 6a624d 958871 fbf5ea a59f8b c1b9a3 7eef8c f4cb37 33355e be534e d7bd8a 7d2f20 676a9f f3c805 a3e9ab"
+  ],
+  [
+   78,
+   "f79474 a85b1e f9f9f9 ddc282 f7da92 8c93ed f6d0a7 f76349 f4cb44 985c32 f5c5b2 ec9984 80aa5d 8e6658 2a211c 4c1c05 f0e5ce 533b34 340a02 bc9f60 6d5146 d49d91 887878 6e3514 ba7c6c f578ce 8ff171 a0cb79 b6b2ae f7cc02 3c3d67"
+  ],
+  [
+   98,
+   "c5cef8 f9f9f9 c1a794 766252 473a30 f8644a d9defa f3c4b2 f8ecd3 f5d056 2e271d 535156 c8c6ce 948b84 dedfe4 efcfc2 a4a4b2 75757f 2b2c3f 3c0702 d16a5c"
+  ],
+  [
+   103,
+   "c5cef8 f9f9f9 c1a794 d4d9f7 e3e8fb ced3e7 483a30 41424d 776252 f8eacd 4f4d4e bdaea2 fbf2e1 9e9388 2a251d 78787b cfcdcd 686568 8c90a6 b5b2b4 2a2c3e b6bcd7 22150b a9acc3 fac6bd f6624a"
+  ],
+  [
+   115,
+   "c5cef8 f9f9f9 c1a794 766252 473a30 8b8b8b d4d9f9 f6644b f5c4b1 c1c6e7 e3e7fb fbefd5 292728 f7d155 d2d1d2 4f4e52 e7e8e8 686974 9c9ca2 b5b4ba 373843 857d75 f2cdc1 440f04"
+  ],
+  [
+   164,
+   "8593d5 836752 f9f9f9 66a173 c6cef7 f86449 8e96c9 f89d79 2d2319 f6da5a f2e8cf 646776 604f45 3f3a31 b6b7c4 475555 121830 858bb0 53587f 889482 272d53 6e7398 dca689 b2eef8 dd5cf6 9df367 c26c5c 682410 9fa651"
+  ],
+  [
+   182,
+   "f7c977 f8dc9c caa17e f8cd01 7faa5d 463c2f 756351 464844 f9ecd1 f3e1be a6947c e6d3a6 88d199 c5b19d 624f2e 301b02 fbf4e7 fed683 e1c285 5c4215 88743f 432f13 251c15 81a06e a1895b 85796b 313927 eaa871"
+  ],
+  [
+   199,
+   "f7c977 f8dc9c caa17e 766252 473a30 65a272 fdf6f2 f79f7c faebcc f4dfae fbf0df f0e0c1 dfcaa3 ccaf96 a59580 628a69 877b6d 35230a 16261b f8d958 7f9e85 366243 60483a ddb973 957843"
+  ],
+  [
+   211,
+   "f8dc9c f7c977 c5cef8 f9f9f9 766252 caa17d 473a30 65a173 f79e7b f7e9ca edd9ad 759f7f fce6b0 fbf3e3 d5d9f0 342210 94897d d7b190 f6da5a 304034 55765d 594c3c 16251a a1794e bcb5b1"
+  ],
+  [
+   242,
+   "f8dc9c f8ca78 caa17e 766252 473a30 65a272 c5cef8 faf9f9 faebce efd392 fdf4e6 f2dbad 8f7244 fce7b0 2c2312 f69d7b d5d6e7 cbb094 988a79 e6d9c1 5b4b3c 7ca185 e0caa5 f4db5a 5c8264 3e6047 eba892"
+  ],
+  [
+   266,
+   "f8dc9c f8ca78 caa17e 766252 65a272 473a30 8e6c5f dcdbdc fde6ae f8ebcc ecd7b0 4a4640 2a291d 958b7e 221508 7da085 687d6a d5b18e 675743 bcb3a7 4e6551 fdf6e4 e6e4e4 9b7e48"
+  ],
+  [
+   275,
+   "f7db9b caa17e f7c977 746051 483e38 fdfdfd a28a70 f7654e f9eccb 3b2a1c fde6ae b79a80 2c1d0b e1cb9c 8c7058 5b3d24 e7dbc7 d7b38b fcf4df 8f806b 6e5945 c5c6c1 bcb1a1 320d00 f3f0ef"
+  ],
+  [
+   281,
+   "f7db9b f7c977 f7634a f7cd01 faf9f9 f5dfad f9e7c5 bd934b faefdc b5b3b3 9d9489 e1b96f f7a284 291001 f4c13d 624c3c 5a3f11 8f816d d9cebe 43280e 816952 3d362d b7a381 c7b5a1 cac38a ecab97 ca7163"
+  ],
+  [
+   301,
+   "f7db9b f7c977 d0d0d0 f7644a f7cd02 faf9f9 f7e3bc f5a184 faedd2 9a938b e7be6b dddbda dacdad 593b12 bd914d"
+  ],
+  [
+   302,
+   "c8bd9c d9ba7b d0d0d0 f86349 faf9f9 c5bfad f6a184 8c877c d2ccb6 605750 cfaf78"
+  ],
+  [
+   303,
+   "9cb4d3 716c56 d8d8d8 879bb4 999174 e6f7f9 f7644a faf9f9 b0c5d9 f3a286 625e5a dee8ec acb0b9 bcd2e1 798090 f6eacc 2c2928 34363a 424952 5f6977 c0664e f6bd47 5d4737"
+  ],
+  [
+   307,
+   "879bb4 999174 d0d0d0 8ec6f8 f8644a f7f9fa 96a1b5 f4a386 645d5d 616777 f6e9ce dbdadb 9e9b81 2f2a20 798394 7f7668 f4bb4a 42403f 292e35 4a525d babdbc 6b5042 cde3f5 b0aba6 ca836f 68220d"
+  ],
+  [
+   314,
+   "8dc6f9 d0d0d0 999174 879bb4 f7fafd 9bc2e6 e1f6fe a7c1da bee1fa d3edfc bad0e4 d8dfe6 a4cdf4 f3e7c9 faefdb 9a9fa7 3a4250 352f29 f4644d 635d5a 606b79 bbb6b0 84827c 89aad0 f0a187"
+  ],
+  [
+   329,
+   "f9f9f9 a8e3f8 f5ce32 f6bb8c f3ebaf b8e1ee f8f3c9 3c3629 e1e0de 6f7172 645c4e d5bf9e abaaaa c8eafa 3c4b52 8a8e91 ebd27a 978070 a7c8d3 a9a088 081626 1d3b47 d7bd4f 412306 6f96a5 8cb4c1 b28d11 ebcf5d"
+  ]
+ ]
+}

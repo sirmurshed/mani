@@ -1,0 +1,40 @@
+[
+  {
+    "file": "output/Birthday-S01-S03-dusk.mp4",
+    "v": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "12/1",
+      "duration": "21.916667",
+      "nb_read_frames": "263"
+    },
+    "a": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "r_frame_rate": "0/0",
+      "duration": "21.916667",
+      "nb_read_frames": "1028"
+    },
+    "audio": "SHA256=71f5c57b1cb6b725ed0eefdf529007a6a5b0fd7e56d77638eccff426b50dfa6d"
+  },
+  {
+    "file": "output/Birthday-S01-S03-dusk-clean.mp4",
+    "v": {
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "r_frame_rate": "12/1",
+      "duration": "21.916667",
+      "nb_read_frames": "263"
+    },
+    "a": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "r_frame_rate": "0/0",
+      "duration": "21.916667",
+      "nb_read_frames": "1028"
+    },
+    "audio": "SHA256=71f5c57b1cb6b725ed0eefdf529007a6a5b0fd7e56d77638eccff426b50dfa6d"
+  }
+]

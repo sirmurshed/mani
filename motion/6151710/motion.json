@@ -1,0 +1,1627 @@
+{
+  "source": "ins/6151710_0.mp4",
+  "fps": 12,
+  "units": "centroid offset from first frame, divided by first region width. +x right, +y down. Mouth height in pixels. No skeletal joints inferred.",
+  "clips": {
+    "sofa": {
+      "key": "sofa",
+      "span": [
+        21,
+        43
+      ],
+      "origin": [
+        464.4,
+        662.5
+      ],
+      "unitPx": 238,
+      "events": [
+        26
+      ],
+      "frames": [
+        {
+          "f": 21,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 22,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 23,
+          "position": [
+            0.0004,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 24,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 25,
+          "position": [
+            0.0004,
+            0.0105
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 26,
+          "position": [
+            0.2529,
+            -1.6887
+          ],
+          "widthRatio": 0.916,
+          "confidence": "high for region"
+        },
+        {
+          "f": 27,
+          "position": [
+            0.2429,
+            -1.6534
+          ],
+          "widthRatio": 0.9202,
+          "confidence": "high for region"
+        },
+        {
+          "f": 28,
+          "position": [
+            0.2429,
+            -1.6534
+          ],
+          "widthRatio": 0.9202,
+          "confidence": "high for region"
+        },
+        {
+          "f": 29,
+          "position": [
+            0.2429,
+            -1.6534
+          ],
+          "widthRatio": 0.9244,
+          "confidence": "high for region"
+        },
+        {
+          "f": 30,
+          "position": [
+            0.2424,
+            -1.6534
+          ],
+          "widthRatio": 0.9244,
+          "confidence": "high for region"
+        },
+        {
+          "f": 31,
+          "position": [
+            0.2424,
+            -1.6534
+          ],
+          "widthRatio": 0.9244,
+          "confidence": "high for region"
+        },
+        {
+          "f": 32,
+          "position": [
+            0.2424,
+            -1.6534
+          ],
+          "widthRatio": 0.9244,
+          "confidence": "high for region"
+        },
+        {
+          "f": 33,
+          "position": [
+            0.2429,
+            -1.6534
+          ],
+          "widthRatio": 0.9244,
+          "confidence": "high for region"
+        },
+        {
+          "f": 34,
+          "position": [
+            0.2429,
+            -1.6534
+          ],
+          "widthRatio": 0.9244,
+          "confidence": "high for region"
+        },
+        {
+          "f": 35,
+          "position": [
+            0.2429,
+            -1.6534
+          ],
+          "widthRatio": 0.9244,
+          "confidence": "high for region"
+        },
+        {
+          "f": 36,
+          "position": [
+            0.2429,
+            -1.6534
+          ],
+          "widthRatio": 0.9244,
+          "confidence": "high for region"
+        },
+        {
+          "f": 37,
+          "position": [
+            0.2429,
+            -1.6534
+          ],
+          "widthRatio": 0.9244,
+          "confidence": "high for region"
+        },
+        {
+          "f": 38,
+          "position": [
+            0.2429,
+            -1.6534
+          ],
+          "widthRatio": 0.9244,
+          "confidence": "high for region"
+        },
+        {
+          "f": 39,
+          "position": [
+            0.2429,
+            -1.6534
+          ],
+          "widthRatio": 0.9244,
+          "confidence": "high for region"
+        },
+        {
+          "f": 40,
+          "position": [
+            0.2429,
+            -1.6534
+          ],
+          "widthRatio": 0.9244,
+          "confidence": "high for region"
+        },
+        {
+          "f": 41,
+          "position": [
+            0.2429,
+            -1.6534
+          ],
+          "widthRatio": 0.9244,
+          "confidence": "high for region"
+        },
+        {
+          "f": 42,
+          "position": [
+            0.2429,
+            -1.6534
+          ],
+          "widthRatio": 0.9244,
+          "confidence": "high for region"
+        }
+      ]
+    },
+    "left-right": {
+      "key": "face",
+      "span": [
+        179,
+        194
+      ],
+      "origin": [
+        338.5,
+        580.1
+      ],
+      "unitPx": 142,
+      "events": [
+        181,
+        183,
+        189,
+        190
+      ],
+      "frames": [
+        {
+          "f": 179,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 41
+        },
+        {
+          "f": 180,
+          "position": [
+            0,
+            0.0007
+          ],
+          "widthRatio": 1,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 40
+        },
+        {
+          "f": 181,
+          "position": [
+            -0.0106,
+            1.0908
+          ],
+          "widthRatio": null,
+          "confidence": "manual estimate",
+          "mouthHeight": null
+        },
+        {
+          "f": 182,
+          "position": [
+            -0.0528,
+            1.3162
+          ],
+          "widthRatio": null,
+          "confidence": "manual estimate",
+          "mouthHeight": null
+        },
+        {
+          "f": 183,
+          "position": [
+            0.2077,
+            -0.4387
+          ],
+          "widthRatio": 1.0282,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 98
+        },
+        {
+          "f": 184,
+          "position": [
+            0.157,
+            -0.2444
+          ],
+          "widthRatio": 1.0141,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 65
+        },
+        {
+          "f": 185,
+          "position": [
+            0.157,
+            -0.2444
+          ],
+          "widthRatio": 1.0141,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 65
+        },
+        {
+          "f": 186,
+          "position": [
+            0.157,
+            -0.2444
+          ],
+          "widthRatio": 1.0141,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 65
+        },
+        {
+          "f": 187,
+          "position": [
+            0.157,
+            -0.2444
+          ],
+          "widthRatio": 1.0141,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 65
+        },
+        {
+          "f": 188,
+          "position": [
+            0.1563,
+            -0.2437
+          ],
+          "widthRatio": 1.0141,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 65
+        },
+        {
+          "f": 189,
+          "position": [
+            0.0817,
+            0.2063
+          ],
+          "widthRatio": 1.1761,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 190,
+          "position": [
+            0.0577,
+            -0.2746
+          ],
+          "widthRatio": 1.0211,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 85
+        },
+        {
+          "f": 191,
+          "position": [
+            0.0577,
+            -0.2746
+          ],
+          "widthRatio": 1.0211,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 85
+        },
+        {
+          "f": 192,
+          "position": [
+            0.0577,
+            -0.2746
+          ],
+          "widthRatio": 1.0211,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 85
+        },
+        {
+          "f": 193,
+          "position": [
+            0.0577,
+            -0.2746
+          ],
+          "widthRatio": 1.0211,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 85
+        }
+      ]
+    },
+    "right-left": {
+      "key": "face",
+      "span": [
+        213,
+        226
+      ],
+      "origin": [
+        346.3,
+        542.1
+      ],
+      "unitPx": 145,
+      "events": [
+        218,
+        219
+      ],
+      "frames": [
+        {
+          "f": 213,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 78
+        },
+        {
+          "f": 214,
+          "position": [
+            -0.0007,
+            -0.0028
+          ],
+          "widthRatio": 1,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 80
+        },
+        {
+          "f": 215,
+          "position": [
+            -0.0007,
+            -0.0055
+          ],
+          "widthRatio": 1.0069,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 80
+        },
+        {
+          "f": 216,
+          "position": [
+            -0.0014,
+            -0.0083
+          ],
+          "widthRatio": 1.0138,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 80
+        },
+        {
+          "f": 217,
+          "position": [
+            -0.0014,
+            -0.0103
+          ],
+          "widthRatio": 1.0138,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 81
+        },
+        {
+          "f": 218,
+          "position": [
+            0.0241,
+            0.4607
+          ],
+          "widthRatio": 1.1724,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 219,
+          "position": [
+            0.0986,
+            -0.0152
+          ],
+          "widthRatio": 1.0207,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 81
+        },
+        {
+          "f": 220,
+          "position": [
+            0.0986,
+            -0.0179
+          ],
+          "widthRatio": 1.0276,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 81
+        },
+        {
+          "f": 221,
+          "position": [
+            0.0986,
+            -0.02
+          ],
+          "widthRatio": 1.0276,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 82
+        },
+        {
+          "f": 222,
+          "position": [
+            0.0986,
+            -0.0228
+          ],
+          "widthRatio": 1.0345,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 82
+        },
+        {
+          "f": 223,
+          "position": [
+            0.0986,
+            -0.0255
+          ],
+          "widthRatio": 1.0414,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 82
+        },
+        {
+          "f": 224,
+          "position": [
+            0.0986,
+            -0.029
+          ],
+          "widthRatio": 1.0483,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 82
+        },
+        {
+          "f": 225,
+          "position": [
+            0.0986,
+            -0.0317
+          ],
+          "widthRatio": 1.0483,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 82
+        }
+      ]
+    },
+    "recoil": {
+      "key": "face",
+      "span": [
+        249,
+        266
+      ],
+      "origin": [
+        334.3,
+        579.2
+      ],
+      "unitPx": 196,
+      "events": [
+        251,
+        253,
+        257,
+        258,
+        261,
+        262
+      ],
+      "frames": [
+        {
+          "f": 249,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 116
+        },
+        {
+          "f": 250,
+          "position": [
+            -0.001,
+            -0.002
+          ],
+          "widthRatio": 1.0102,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 117
+        },
+        {
+          "f": 251,
+          "position": [
+            -0.052,
+            1.202
+          ],
+          "widthRatio": 1.3776,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 252,
+          "position": [
+            -0.0638,
+            1.4179
+          ],
+          "widthRatio": 1.3878,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 253,
+          "position": [
+            0.2051,
+            -0.3969
+          ],
+          "widthRatio": 1.0612,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 117
+        },
+        {
+          "f": 254,
+          "position": [
+            0.1587,
+            -0.2311
+          ],
+          "widthRatio": 1.0663,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 124
+        },
+        {
+          "f": 255,
+          "position": [
+            0.1587,
+            -0.2352
+          ],
+          "widthRatio": 1.0714,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 125
+        },
+        {
+          "f": 256,
+          "position": [
+            0.1592,
+            -0.2393
+          ],
+          "widthRatio": 1.0816,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 126
+        },
+        {
+          "f": 257,
+          "position": [
+            0.0745,
+            0.2617
+          ],
+          "widthRatio": 1.2551,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 258,
+          "position": [
+            0.0485,
+            -0.2561
+          ],
+          "widthRatio": 1.0969,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 119
+        },
+        {
+          "f": 259,
+          "position": [
+            0.0474,
+            -0.2602
+          ],
+          "widthRatio": 1.1071,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 119
+        },
+        {
+          "f": 260,
+          "position": [
+            0.0474,
+            -0.2638
+          ],
+          "widthRatio": 1.1122,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 119
+        },
+        {
+          "f": 261,
+          "position": [
+            0.1791,
+            -0.6255
+          ],
+          "widthRatio": 1.0765,
+          "confidence": "medium, deforming region",
+          "mouthHeight": 113
+        },
+        {
+          "f": 262,
+          "position": [
+            0.2102,
+            -0.2316
+          ],
+          "widthRatio": 1,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 263,
+          "position": [
+            0.2051,
+            -0.1587
+          ],
+          "widthRatio": 0.9949,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 264,
+          "position": [
+            0.2051,
+            -0.1679
+          ],
+          "widthRatio": 0.9949,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 265,
+          "position": [
+            0.2051,
+            -0.1679
+          ],
+          "widthRatio": 0.9949,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        }
+      ]
+    },
+    "reach": {
+      "key": "face",
+      "span": [
+        266,
+        276
+      ],
+      "origin": [
+        327.2,
+        516.2
+      ],
+      "unitPx": 189,
+      "events": [
+        266,
+        269,
+        271
+      ],
+      "frames": [
+        {
+          "f": 266,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 267,
+          "position": [
+            -0.0979,
+            -0.1164
+          ],
+          "widthRatio": 0.9841,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 268,
+          "position": [
+            -0.0979,
+            -0.1164
+          ],
+          "widthRatio": 0.9841,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 269,
+          "position": [
+            0.2503,
+            0.1593
+          ],
+          "widthRatio": 1.0317,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 270,
+          "position": [
+            0.2503,
+            0.1593
+          ],
+          "widthRatio": 1.0317,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 271,
+          "position": [
+            0.2497,
+            0.0804
+          ],
+          "widthRatio": 1.0317,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 272,
+          "position": [
+            0.2503,
+            0.1593
+          ],
+          "widthRatio": 1.0317,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 273,
+          "position": [
+            0.2503,
+            0.1593
+          ],
+          "widthRatio": 1.0317,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 274,
+          "position": [
+            0.2503,
+            0.1593
+          ],
+          "widthRatio": 1.0317,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        },
+        {
+          "f": 275,
+          "position": [
+            0.2503,
+            0.1593
+          ],
+          "widthRatio": 1.0317,
+          "confidence": "medium, deforming region",
+          "mouthHeight": null
+        }
+      ]
+    },
+    "remote": {
+      "key": "remote",
+      "span": [
+        271,
+        276
+      ],
+      "origin": [
+        465.2,
+        874.8
+      ],
+      "unitPx": 194,
+      "events": [
+        271,
+        272
+      ],
+      "frames": [
+        {
+          "f": 271,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 272,
+          "position": [
+            0.0005,
+            0.0624
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 273,
+          "position": [
+            0.0005,
+            0.0624
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 274,
+          "position": [
+            0.0005,
+            0.0624
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 275,
+          "position": [
+            0.0005,
+            0.0624
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        }
+      ]
+    },
+    "seated": {
+      "key": "shirt",
+      "span": [
+        276,
+        353
+      ],
+      "origin": [
+        363.2,
+        476.8
+      ],
+      "unitPx": 80,
+      "events": [
+        285,
+        290,
+        328,
+        330
+      ],
+      "frames": [
+        {
+          "f": 276,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 277,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 278,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 279,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 280,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 281,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 282,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 283,
+          "position": [
+            0,
+            0
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 284,
+          "position": [
+            -0.0062,
+            -0.0062
+          ],
+          "widthRatio": 0.9875,
+          "confidence": "high for region"
+        },
+        {
+          "f": 285,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 286,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 287,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 288,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 289,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 290,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 291,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 292,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 293,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 294,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 295,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 296,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 297,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 298,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 299,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 300,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 301,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 302,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 303,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 304,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 305,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 306,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 307,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 308,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 309,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 310,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 311,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 312,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 313,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 314,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 315,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 316,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 317,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 318,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 319,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 320,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 321,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 322,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 323,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 324,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 325,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 326,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 327,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 328,
+          "position": [
+            0.0025,
+            -0.0163
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 329,
+          "position": [
+            -0.005,
+            0.0112
+          ],
+          "widthRatio": 1,
+          "confidence": "high for region"
+        },
+        {
+          "f": 330,
+          "position": [
+            -0.0187,
+            -0.0488
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 331,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 332,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 333,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 334,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 335,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 336,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 337,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 338,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 339,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 340,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 341,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 342,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 343,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 344,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 345,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 346,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 347,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 348,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 349,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 350,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 351,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        },
+        {
+          "f": 352,
+          "position": [
+            -0.0225,
+            -0.0312
+          ],
+          "widthRatio": 0.975,
+          "confidence": "high for region"
+        }
+      ]
+    }
+  }
+}

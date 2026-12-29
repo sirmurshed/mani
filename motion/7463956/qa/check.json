@@ -1,0 +1,16 @@
+{
+  "reference": "../ins/7463956_0.mp4",
+  "output": "output/Weather-Cat.mp4",
+  "pair": "output/Weather-Cat-compare.mp4",
+  "width": 720,
+  "height": 1280,
+  "r_frame_rate": "12/1",
+  "duration": "28.750000",
+  "nb_read_frames": "345",
+  "identicalPresentationTimes": {
+    "videoFrames": 345,
+    "audioPackets": 621
+  },
+  "aac": "SHA256=a02ff641c4d4c45ad63f2949e9781627f2613ecc3aa1105e86a38cbc9a4ac0e4",
+  "decodedAudio": "SHA256=9a7c373092e3d4b3e739fd760a46ebe00794c669ce9f8e65fcfcbb3059f441d1"
+}

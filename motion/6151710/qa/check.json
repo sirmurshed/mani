@@ -1,0 +1,16 @@
+{
+  "reference": "../ins/6151710_0.mp4",
+  "output": "output/Yalda-Cat.mp4",
+  "pair": "output/Yalda-Cat-compare.mp4",
+  "width": 720,
+  "height": 1280,
+  "r_frame_rate": "12/1",
+  "duration": "30.750000",
+  "nb_read_frames": "369",
+  "identicalPresentationTimes": {
+    "videoFrames": 369,
+    "audioPackets": 664
+  },
+  "aac": "SHA256=14de8527b4c217e6245d5241a5eeddf90238498179da12b19661e913c1e9099e",
+  "decodedAudio": "SHA256=311683ad15d012b90341c8917c23ec76d19c56a1982dfd045cd922f52711246b"
+}

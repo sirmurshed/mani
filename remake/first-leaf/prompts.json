@@ -1,0 +1,34 @@
+[
+  {
+    "file": "../public/first-leaf/hero.png",
+    "mode": "ImageGen built-in",
+    "prompt": "Create a single production sprite sheet on transparent alpha, square, exactly NINE full body drawings of the same hoodie man in a strict evenly aligned THREE columns by THREE rows grid. Invisible square grid cells with generous clear space, absolutely no overlap. Use these reference frames as binding cartoon style and character design. Simple slightly wonky 2D internet cartoon, loosely hand-inked thin black outlines, absolutely flat colors. Dark charcoal forest green plain hooded sweatshirt with hood UP, no strings, rounded peach oval face, tiny short black line eyes, thin expressive eyebrows, simple wide smile. Long loose periwinkle blue straight pants, little black shoes. Same scale and same proportions throughout, lean adult, as tall as four heads. Do NOT make chibi or 3D. No words no logo no shading no ground no shadow, no props and NO leaves. Every figure fully visible from head to toe including all fingers. \nReading left to right:\nRow 1: a proper walking cycle all facing RIGHT in perfect side profile, animated and carefree. First cell long stride one foot forward arms swinging, second cell passing step one knee lifted back, third cell opposite long stride other arm now out in front.\nRow 2: Still facing RIGHT. First standing still looking up in wonder arms down, second raising one arm to the right with palm turned up to catch something, third smiling with eyes closed and open palm extended flat in front, elbow bent, delighted. Hands completely empty.\nRow 3: First man facing camera laughing with arms stretched out wide inviting the sky to rain down on him, second facing camera suddenly looking straight up with terrified bulging white eyes and mouth wide open as in the third reference, third in a deep crouch on both feet covering his hood with his arms in panic. \nAvoid any background, dividers, decoration, shadows, text or motion marks. Match crude and funny reference line art, keep same colors and character identity. Leave clear transparent padding on all four sides of each isolated sprite.",
+    "referenced_image_paths": [
+      "analysis/refs/2.png",
+      "analysis/refs/9.png",
+      "analysis/refs/4.png"
+    ],
+    "transparent_background": true
+  },
+  {
+    "file": "../public/first-leaf/props.png",
+    "mode": "ImageGen built-in",
+    "prompt": "Create a SQUARE animation prop atlas with exactly FOUR SEPARATE drawings arranged in a precise 2 by 2 square grid on real transparent alpha. These are isolated pieces for cutout animation matching the supplied reference internet cartoon. Simple loose black ink lines, organic and silly, extremely flat solid colors, no lighting or gradients. Match the simple doodle style of the tree and walking scene, NO realism. Leave transparent gaps between all four, do NOT put a box or any divisions around them. All four must be WHOLE, no cropping.\nTOP LEFT: one tall winter tree with NO leaves. Dark cocoa brown trunk planted near the RIGHT, curving and splitting into about six graceful bare irregular branches spreading towards the LEFT. Thin black outline. No ground or roots or shadow. A little whimsical, completely bare. Entire tree from base to tip.\nTOP RIGHT: one isolated big dense wide rust-orange and red-orange autumn tree CROWN ONLY like one wide round scalloped fluffy cloud with a few loose maple leaf details and inner curved ink marks, black cartoon outline. NO stem, trunk or branches, no holes. Slightly wider than tall.\nBOTTOM LEFT: one broad large heap of fallen autumn maple leaves, shaped like a big mound, in warm amber, burnt orange, brick, golden and rust tones with clear slightly wobbly black outlines. Shape is a hemisphere with a wide flat base. About 30 big overlapping SIMPLE individual pointed leaves, like the leaves on the ground in the reference. No person inside or near it, no floor or shadow or dust. Just the pile.\nBOTTOM RIGHT: a small collection of exactly FOUR isolated individual autumn maple leaves nicely spaced apart in their own little 2 x 2 grid. One bright vermilion red leaf, one golden yellow, one russet orange, one brown. Each is a different rotation, VERY simple large angular lobes, single short stem, black ink contour. Like the individual little fallen leaves in image 1.\nNo people. Absolutely no backdrop, text, letters, labels, logo or other props anywhere.",
+    "referenced_image_paths": [
+      "analysis/refs/2.png",
+      "remake/public/first-leaf/hero.png"
+    ],
+    "transparent_background": true
+  },
+  {
+    "file": "../public/first-leaf/expressions.png",
+    "mode": "ImageGen built-in",
+    "prompt": "SQUARE 2x2 sprite sheet with exactly FOUR SEPARATE character acting drawings, real transparent alpha. Even invisible grid with generous gutters and all sides clear. Character is EXACTLY the same cartoon adult male in a dark charcoal green hoodie from reference 1, same proportions, same tiny black eyebrow arches and flat peach skin, same simple funny black ink outlines. Reference 2 shows the style of the original close-up. Reference 3 shows maple leaf design. No shadows, flat colors. No text. Each drawing uses its own equal square cell.\nTOP LEFT: from waist up in three quarter profile facing RIGHT, beaming happily with eyes closed, toothless smiling mouth, one hand presented palm up to the RIGHT at chin level, looking dreamily at HIS EMPTY PALM. As in row 2 last pose of reference 1. No leaf yet. Show entirety of sleeves and all empty fingers. \nTOP RIGHT: from waist up facing viewer, laughing jubilantly, both arms up stretched into a V wide, fingers open, chin tilted up, huge happy smile. No lower body. \nBOTTOM LEFT: ONLY front view of his HEAD, hood up surrounding peach face, and just the very top of his neck. Flat silent exhausted deadpan expression looking straight at the viewer. Small horizontal dash eyes, drawn little eyebrows, tiny horizontal mouth. No torso, no leaves attached.\nBOTTOM RIGHT: EXACT same hooded head as bottom left including silhouette, shape, scale, angle, and placement, but a very large bright tomato red cartoon maple leaf with black outline and stem pointing down is SPLATTED FLAT ON HIS FACE. It covers both eyes, nose, cheeks. Only a tiny deadpan straight mouth visible. Head still fully visible underneath leaf. \nKeep clean, rudimentary cartoon doodle appeal. No backgrounds, no additional elements, no captions. Leave each fully within its own quadrant, NO cropping of hands.",
+    "referenced_image_paths": [
+      "remake/public/first-leaf/hero.png",
+      "analysis/refs/9.png",
+      "remake/public/first-leaf/props.png"
+    ],
+    "transparent_background": true
+  }
+]

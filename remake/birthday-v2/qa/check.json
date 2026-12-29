@@ -1,0 +1,62 @@
+{
+  "reports": [
+    {
+      "file": "output/Birthday-Film-v2.mp4",
+      "v": {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "12/1",
+        "duration": "53.416667",
+        "nb_read_frames": "641"
+      },
+      "a": {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "duration": "53.416667",
+        "nb_read_frames": "2504"
+      },
+      "audio": "SHA256=505bb574b8c7ef70147fd5478cfcc408f97d28a54ccf7264d44dd448cdbdeec7"
+    },
+    {
+      "file": "output/Birthday-Film-v2-clean.mp4",
+      "v": {
+        "codec_name": "h264",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "12/1",
+        "duration": "53.416667",
+        "nb_read_frames": "641"
+      },
+      "a": {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "duration": "53.416667",
+        "nb_read_frames": "2504"
+      },
+      "audio": "SHA256=505bb574b8c7ef70147fd5478cfcc408f97d28a54ccf7264d44dd448cdbdeec7"
+    },
+    {
+      "file": "output/Birthday-Film-v2-compare.mp4",
+      "v": {
+        "codec_name": "h264",
+        "width": 1440,
+        "height": 1280,
+        "r_frame_rate": "12/1",
+        "duration": "53.416667",
+        "nb_read_frames": "641"
+      },
+      "a": {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "r_frame_rate": "0/0",
+        "duration": "53.416667",
+        "nb_read_frames": "2504"
+      },
+      "audio": "SHA256=505bb574b8c7ef70147fd5478cfcc408f97d28a54ccf7264d44dd448cdbdeec7"
+    }
+  ],
+  "oldAudio": "SHA256=505bb574b8c7ef70147fd5478cfcc408f97d28a54ccf7264d44dd448cdbdeec7"
+}
