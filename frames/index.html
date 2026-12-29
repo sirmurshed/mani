@@ -1,0 +1,71 @@
+<!doctype html><html dir="rtl" lang="fa"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پاییز | میز بازبینی فریم‌ها</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:16px 3vw 32px;max-width:1220px;background:#141a19;color:#f8f6e8;font:15px/1.7 Tahoma,Arial,sans-serif}
+header,nav,.line,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,.line{justify-content:space-between}header{border-bottom:1px solid #414a46;padding:0 0 15px}
+h1{font-size:22px;margin:0}a{color:#ffb481;text-underline-offset:5px}main{display:grid;grid-template-columns: minmax(0,1fr) 300px;gap:26px;margin-top:18px}
+section{display:flex;gap:12px;justify-content:center;align-items:flex-start}figure{margin:0;width:calc(50% - 6px);max-width:39vh}figcaption{text-align:center;padding-bottom:7px}video,img{width:100%;display:block;border-radius:6px;aspect-ratio:9/16;background:#222}
+button,select,input{font:inherit;color:inherit;cursor:pointer}select,button{padding:7px 12px;border:1px solid #515e57;border-radius:7px;background:#242c29}
+button:hover{background:#384841}button:disabled{opacity:.42}#play{background:#ffb481;color:#241e19;border-color:#ffb481;font-weight:bold}
+input[type=range]{accent-color:#ffac72;width:100%;margin:16px 0;direction:ltr}
+select{width:100%;margin:7px 0 15px}output{font:bold 30px monospace;letter-spacing:1px;color:#ffb481}small,time{color:#b6c3be;font-size:14px}
+aside{padding-top:27px}aside>div{margin:6px 0}article{margin-top:24px;padding-top:16px;border-top:1px solid #414a46}
+#strip{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;direction:ltr;margin:15px 0}#strip button{padding:3px;position:relative;font:14px monospace;color:#dfe6df}
+#strip .sel{border-color:#ffb481;color:#ffb481;background:#58402f}#strip img{margin-bottom:5px}#strip img{border-radius:4px}p{margin:7px 0}
+@media(max-width:890px){main{grid-template-columns:1fr;gap:10px}aside{padding:0}figure{max-width:29vh}article{margin-top:12px}#strip{gap:2px}h1{font-size:19px}}
+</style>
+<header><h1>پاییز　<small>بازبینی ۲۸۲ فریم</small></h1><nav><a href="Autumn-282.mp4">نسخهٔ کامل</a><a href="Autumn-266.mp4">بدون کارت آخر</a><a href="art/paper.png">بافت‌های ImageGen</a></nav></header>
+<main><section>
+<figure><figcaption>مرجع</figcaption><video id="v" src="../ins/4449894_0.mp4" preload="auto" playsinline></video></figure>
+<figure><figcaption>بازسازی</figcaption><img id="cel" alt="فریم بازسازی‌شده"><video id="movie" src="Autumn-282.mp4" muted playsinline style="display:none"></video></figure>
+</section><aside>
+<div class="line"><output id="f" dir="ltr"></output><time id="t" dir="ltr"></time></div>
+<input type="range" min="0" max="281" value="0" id="r" aria-label="شماره فریم">
+<div class="row"><button id="play">پخش</button><button id="back">قبلی</button><button id="next">بعدی</button><button id="rate">۱×</button></div>
+<article><label for="jump">پرش به حرکت</label><select id="jump"></select>
+<div class="line"><a id="raw" target="_blank">تصویر PNG</a><a id="vec" target="_blank">طرح SVG</a></div>
+<p><small>با کلید راست یک فریم جلو برو و با کلید چپ برگرد. برای پخش یا مکث، کلید فاصله را بزن. شماره‌گذاری از صفر شروع می‌شود.</small></p></article>
+<article><div class="line">شباهت ساختاری <b id="score"></b></div>
+<small>مقایسهٔ همین فریم در دو ویدیوی نهایی و مرجع. مقدار ۱ به معنی تطابق کامل در معیار SSIM است.</small>
+<p><small>مسیرهای برداری از ویدیوی مرجع استخراج شده‌اند. بافت و رنگ زمینه در مرحلهٔ رندر اضافه شده‌اند.</small></p></article>
+</aside></main><div id="strip"></div>
+<script src="scores.js"></script><script>
+const $=id=>document.getElementById(id), v=$('v'), b=$('movie'),r=$('r'),s=$('jump'),strip=$('strip');
+const key=i=>String(i).padStart(3,'0');
+const cuts=[[0,'پنجره'],[3,'باز شدن پنجره'],[11,'جمع کردن دست‌ها'],[13,'شهر'],[27,'کمد'],[32,'پرتاب لباس‌ها'],[37,'پوشیدن هودی'],[51,'کافه'],[59,'نوشیدن قهوه'],[80,'قدم زدن'],[92,'آفتاب'],[104,'ساحل'],[110,'فرود'],[112,'پرش'],[127,'شادی'],[144,'ترس'],[149,'ضربه'],[151,'نمای نزدیک غول'],[152,'سقوط'],[157,'بلند کردن'],[161,'پرتاب'],[165,'پرواز'],[171,'اتاق'],[177,'تخت'],[181,'پرده'],[182,'تاریکی'],[199,'نمای نزدیک گوشی'],[266,'کارت پایانی']];
+for(const [i,n] of cuts)s.add(new Option(key(i)+'　'+n,i));
+let idx=0,playing=false,raf;
+function show(f){
+ idx=Math.max(0,Math.min(281,f));const k=key(idx);r.value=idx;
+ $('f').value=k+' / 281';$('t').textContent=(idx/12).toFixed(3)+' s';
+ $('raw').href='png/'+k+'.png';$('vec').href='svg/'+k+'.svg';
+ s.value=cuts.findLast(([n])=>n<=idx)[0];$('score').textContent=scores[idx].toFixed(4);
+ $('back').disabled=idx===0;$('next').disabled=idx===281;
+}
+function stop(i){
+ playing=false;v.pause();b.pause();cancelAnimationFrame(raf);show(i);
+ v.currentTime=(idx+.35)/12;b.style.display='none';$('cel').style.display='block';$('cel').src=$('raw').href;$('play').textContent='پخش';
+ const start=Math.min(275,Math.max(0,idx-3));strip.replaceChildren();
+ for(let j=start;j<start+7;j++){
+    const btn=document.createElement('button');btn.innerHTML='<img alt="" src="png/'+key(j)+'.png">'+key(j);btn.onclick=()=>stop(j);
+    if(j===idx)btn.className='sel';strip.append(btn);
+ }
+}
+function tick(){
+ if(!playing)return;
+ if(v.ended||v.currentTime>=23.5)return stop(281);
+ if(Math.abs(b.currentTime-v.currentTime)>.045)b.currentTime=v.currentTime;
+ show(Math.floor(v.currentTime*12));raf=requestAnimationFrame(tick);
+}
+function play(){
+ if(playing)return stop(idx);playing=true;
+ const start=idx>=281?0:idx/12;v.currentTime=start;b.currentTime=start;
+ $('cel').style.display='none';b.style.display='block';$('play').textContent='مکث';strip.replaceChildren();
+ Promise.all([v.play(),b.play()]).then(tick).catch(()=>stop(idx));
+}
+$('play').onclick=play;$('back').onclick=()=>stop(idx-1);$('next').onclick=()=>stop(idx+1);
+r.oninput=()=>stop(+r.value);s.onchange=()=>stop(+s.value);
+$('rate').onclick=()=>{v.playbackRate=b.playbackRate=v.playbackRate===1?.5:v.playbackRate===.5?.25:1;$('rate').textContent=v.playbackRate+'×'};
+onkeydown=e=>{if(e.target===s)return;if(['ArrowLeft','ArrowRight',' '].includes(e.key)){e.preventDefault();if(e.key===' ')play();else stop(idx+(e.key==='ArrowRight'?1:-1))}};
+stop(Math.min(281,Math.max(0,parseInt(location.hash.slice(1))||0)));
+</script></html>
