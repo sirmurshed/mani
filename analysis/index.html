@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دفتر حرکت · دوازده انیمیشن</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;background:#f8f6ef;color:#192e2a;font:16px/1.94 Tahoma,Arial,sans-serif;max-width:1340px;padding:22px 4vw 50px}
+nav,header,.row,.between,.screens,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.between{justify-content:space-between}header{border-bottom:1px solid #c9cfc5;padding-bottom:15px}a{color:#a03920;text-underline-offset:5px;text-decoration-thickness:1px}
+select,button{font:inherit;cursor:pointer;color:inherit;background:#fffdf6;padding:6px 12px;border:1px solid #c3cabe;border-radius:8px}select{font-weight:bold;max-width:100%}button:hover,button.active{background:#203d35;color:white}
+main{display:grid;grid-template-columns: minmax(0,1.22fr) minmax(300px,1fr);gap:4%;align-items:start;margin:28px 0}
+h1,h2,p{margin:0 0 11px}h1{font-size:clamp(28px,3vw,42px);line-height:1.55}h2{font-size:18px;color:#a93e20}small,.muted{color:#566860;font-size:14px}bdi,output{font-variant-numeric:tabular-nums}strong{font-size:20px}
+.screens{gap:9px;justify-content:center;flex-wrap:nowrap;align-items:flex-start}figure{margin:0;flex:1;text-align:center;min-width:0;max-width:300px}video{display:block;width:100%;aspect-ratio:9/16;background:#182724;border-radius:10px}figcaption{font-size:14px;margin:6px 0}article{padding:10px 0 0}aside{position:sticky;top:15px}button{font-size:14px}.row{gap:6px}#changes{cursor:crosshair;display:block;width:100%;height:90px;direction:ltr;touch-action:pan-y}#sheet{width:100%;cursor:crosshair;border-radius:8px}
+section,footer{border-top:1px solid #c9cfc5;padding-top:18px;margin-top:24px}#play{background:#c54a28;color:white;border:0}output{direction:ltr;display:block;font:14px/1.8 monospace}summary{cursor:pointer}details{margin-top:14px}#summary{font-size:15px}#stops{margin-top:12px}#stops bdi{margin-left:7px;opacity:.76;font-family:monospace}
+@media(max-width:850px){main{display:flex;flex-direction:column;gap:16px}article,aside{width:100%}aside{position:static;order:-1}figure{max-width:220px}nav{gap:8px}select{font-size:15px}}
+</style>
+<header><div><strong>دفتر حرکت</strong>　<small>۱۲ کلیپ　/　۵٬۹۸۷ فریم</small></div>
+<nav><a href="../frames/index.html">نسخهٔ فریم‌به‌فریم</a><a href="../remake/output/Study.mp4">مرور یک‌دقیقه‌ای</a><a href="../remake/output/Autumn.mp4">بازسازی پاییز</a><select id="pick" aria-label="انتخاب کلیپ"></select></nav></header>
+<main><article>
+<div class="between"><span id="summary" class="muted"></span><bdi id="id" class="muted"></bdi></div>
+<h1 id="title"></h1><h2 id="subtitle"></h2><p id="body"></p>
+<h2>پیشنهاد بازسازی</h2><p id="plan"></p>
+<section><div class="between"><strong>لحظه‌های کلیدی</strong><small>برای رفتن به هر لحظه، روی آن بزن</small></div><div class="row" id="stops"></div></section>
+</article>
+<aside>
+<div class="screens"><figure><video id="source" playsinline preload="auto"></video><figcaption>مرجع</figcaption></figure><figure id="second"><video id="copy" muted playsinline preload="auto" src="../remake/output/Autumn.mp4"></video><figcaption>بازسازی با ImageGen و Revideo</figcaption></figure></div>
+<div class="between"><div class="row"><button id="play">پخش</button><button id="prev">قبلی</button><button id="next">فریم بعد</button><button id="speed">سرعت ۱×</button></div><output id="clock"></output></div>
+<canvas id="changes" width="1200" height="180" aria-label="میزان تغییر هر فریم، زمان از چپ به راست"></canvas>
+<small>زمان از چپ به راست است. برای جابه‌جایی، روی نمودار بزن یا بکش. ارتفاع هر ستون سهم پیکسل‌های تغییرکرده را نشان می‌دهد.</small>
+<div class="muted" id="explain"></div></aside></main>
+<section><div class="between"><strong>۲۴ فریم از مرجع</strong><small>پخش از تصویر انتخابی، به‌ترتیب از چپ به راست</small></div>
+<img id="sheet" alt="نمونه‌گیری فریم‌های مرجع با زمان به ثانیه"></section>
+<details><summary>روش اندازه‌گیری و محدودیت‌ها</summary>
+<p>همهٔ فریم‌ها در اندازهٔ ۱۴۴ در ۲۵۶ بررسی شدند. اگر اختلاف یکی از سه کانال رنگ یک پیکسل از ۲۸ بیشتر باشد، آن پیکسل تغییرکرده حساب می‌شود. در نمودار، قلهٔ محلی بالای ۲۲٪ با رنگ آجری مشخص شده. حرکت دوربین، روشن شدن محیط و نوشته هم می‌توانند چنین قله‌ای بسازند. سهم فریم‌های کم‌تغییر از مقایسه‌هایی محاسبه شده که کمتر از ۰٫۷٪ پیکسل‌ها در آن‌ها تغییر کرده‌اند. این رقم تعداد طراحی‌های یکتا را مشخص نمی‌کند.</p>
+<p>شماره‌گذاری از فریم صفر شروع می‌شود. نقاط پاییز با فریم تعیین شده‌اند و زمان‌های سایر کلیپ‌ها نمونه‌های تقریبی‌اند. در پاییز، صدا از مرجع پخش می‌شود. بازسازی در فریم ۲۶۵ تمام می‌شود و در بخش تبلیغاتی مرجع روی همان تصویر می‌ماند.</p></details>
+<footer><a href="../remake/prompts.json">پرامپت‌های ImageGen</a> · <a href="../remake/public/poses.png">حرکت</a> · <a href="../remake/public/acting.png">بازی و واکنش</a> · <a href="../remake/public/bed.png">پرتاب و تخت</a></footer>
+<script src="stats.js"></script><script src="notes.js"></script>
+<script>
+const $=s=>document.getElementById(s), v=$('source'), b=$('copy'), pick=$('pick'), graph=$('changes'),g=graph.getContext('2d');
+const fa=x=>x.toLocaleString('fa-IR',{maximumFractionDigits:2});let d,pilot,idx=0;
+for(const a of clips)pick.add(new Option(notes[a.id][0]+'  ·  '+a.id,a.id));
+function choose(id){
+ v.pause();b.pause();d=clips.find(a=>a.id===id)||clips[3];pilot=d.id==='4449894';pick.value=d.id;
+ const [name,subtitle,body,how,cues]=notes[d.id];
+ for(const [target,val] of Object.entries({title:name,subtitle,body,plan:how,id:d.id+'_0.mp4',summary:fa(d.n/d.fps)+' ثانیه　·　'+fa(d.n)+' فریم　·　'+fa(d.fps)+' فریم در ثانیه'}))$(target).textContent=val;
+ $('second').hidden=!pilot;v.src='../ins/'+d.id+'_0.mp4';v.playbackRate=b.playbackRate=1;$('speed').textContent='سرعت ۱×';
+ $('explain').textContent=fa(Math.round(d.holds*100/(d.n-1)))+'٪ از فریم‌ها کم‌تغییرند.'+(pilot?' کارت تبلیغاتی از ثانیهٔ ۲۲٫۱۷ فقط در مرجع دیده می‌شود.':'');
+ $('stops').replaceChildren();$('sheet').src=d.id+'.jpg';
+ for(const [t,name] of cues){
+   const f=pilot?t:Math.round(t*d.fps),el=document.createElement('button');el.dataset.f=f;
+   el.innerHTML='<bdi>'+(f/d.fps).toFixed(2)+'</bdi>'+name;el.title='فریم '+fa(f);el.onclick=()=>seek(f);$('stops').append(el);
+ }
+ if(pilot)b.currentTime=0;show(0)
+}
+function show(i){
+ idx=i;$('clock').value=(i/d.fps).toFixed(2)+' s  ·  F'+i;
+ g.clearRect(0,0,1200,180);let w=1200/d.n;
+ d.delta.forEach((v,j)=>{g.fillStyle=d.changes.includes(j)?'#ca4a26':'#768f80';g.fillRect(w*j,177,w+.2,-Math.max(3,1.65*v))});
+ g.fillStyle='#192e2a';g.fillRect(w*i,0,5,180);
+ let btn=[...$('stops').children];let found=btn.findLast(a=>Number(a.dataset.f)<=i);btn.forEach(a=>a.classList.toggle('active',a===found))
+}
+function seek(f){
+ v.pause();b.pause();let i=Math.max(0,Math.min(d.n-1,Math.round(f)));v.currentTime=(i+.1)/d.fps;if(pilot)b.currentTime=(Math.min(265,i)+.1)/12;show(i)
+}
+function sync(){
+ if(v.paused)return;
+ let i=Math.min(d.n-1,Math.floor(v.currentTime*d.fps));if(i!==idx)show(i);
+ if(pilot&&i<266&&Math.abs(v.currentTime-b.currentTime)>.065)b.currentTime=v.currentTime;
+ requestAnimationFrame(sync)
+}
+$('play').onclick=()=>{if(v.paused){if(v.ended)seek(0);v.play();if(pilot&&idx<266){b.currentTime=v.currentTime;b.play()}}else v.pause()};
+v.onplay=()=>{$('play').textContent='مکث';sync()};v.onpause=()=>{b.pause();$('play').textContent='پخش'};
+$('prev').onclick=()=>seek(idx-1);$('next').onclick=()=>seek(idx+1);
+$('speed').onclick=()=>{let speed=v.playbackRate===1?.5:v.playbackRate===.5?.25:1;v.playbackRate=b.playbackRate=speed;$('speed').textContent='سرعت '+fa(speed)+'×'};
+pick.onchange=()=>choose(pick.value);
+graph.onpointerdown=e=>seek(e.offsetX/graph.clientWidth*d.n);graph.onpointermove=e=>{if(e.buttons===1)graph.onpointerdown(e)};
+$('sheet').onclick=e=>{const el=$('sheet');seek((Math.floor(e.offsetY/el.height*3)*8+Math.floor(e.offsetX/el.width*8))*(d.n-1)/23);v.scrollIntoView({block:'center',behavior:'smooth'})};
+choose(location.hash.slice(1));
+</script></html>
+
