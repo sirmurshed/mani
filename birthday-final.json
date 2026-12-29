@@ -1,0 +1,44 @@
+{
+  "fps": 12,
+  "width": 720,
+  "height": 1280,
+  "frames": 641,
+  "voice": "remake/birthday/audio/voice.wav",
+  "originalVoice": "remake/birthday/audio/Untitled Session 17.mp3",
+  "master": "remake/output/Birthday-Final-clean.mp4",
+  "captioned": "remake/output/Birthday-Final.mp4",
+  "scenes": [
+    {
+      "folder": "birthday-cat",
+      "frames": 83
+    },
+    {
+      "folder": "birthday-s02-v2",
+      "frames": 104
+    },
+    {
+      "folder": "birthday-s03-dusk",
+      "frames": 76
+    },
+    {
+      "folder": "birthday-s04",
+      "frames": 69
+    },
+    {
+      "folder": "birthday-s05-v3",
+      "frames": 74
+    },
+    {
+      "folder": "birthday-s06",
+      "frames": 80
+    },
+    {
+      "folder": "birthday-s07",
+      "frames": 65
+    },
+    {
+      "folder": "birthday-s08-v2",
+      "frames": 90
+    }
+  ]
+}
